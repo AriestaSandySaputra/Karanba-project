@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#7B2438" />
+  <title>Karanba Admin</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="/static/admin.js" defer></script>
+</head>
+<body class="bg-[#faf6ee] text-karanba-ink">
+  <aside class="fixed inset-y-0 left-0 z-40 hidden w-64 flex-col overflow-hidden bg-gradient-to-b from-karanba-wine to-karanba-wineDark text-white lg:flex">
+    <div class="pointer-events-none absolute -bottom-28 -left-28 h-72 w-72 rounded-full border-[32px] border-white/5"></div>
+    <div class="relative flex items-center gap-3 px-6 py-6">
+      <span class="display-font text-3xl font-bold tracking-tight">Karanba</span>
+      <span class="rounded-full bg-karanba-cream px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-karanba-wine">Admin</span>
+    </div>
+    <nav id="nav" class="relative flex-1 space-y-1 px-3" aria-label="Menu admin"></nav>
+  </aside>
+
+  <div class="lg:pl-64">
+    <header class="sticky top-0 z-20 flex items-center gap-3 border-b border-karanba-sand/60 bg-white/85 px-4 py-3 backdrop-blur sm:px-6">
+      <h1 id="title" class="display-font text-xl font-bold text-karanba-wine sm:text-2xl">Ringkasan</h1>
+      <div class="ml-auto flex items-center gap-3">
+        <a href="/" target="_blank" rel="noopener noreferrer" class="hidden rounded-full border border-karanba-sand px-3.5 py-2 text-sm font-semibold text-karanba-wine transition hover:bg-karanba-cream sm:inline-block">Lihat website</a>
+        <span id="who" class="hidden text-sm text-stone-600 md:inline"></span>
+        <button id="logout" type="button" class="rounded-full bg-karanba-wine px-4 py-2 text-sm font-bold text-white transition hover:bg-karanba-wineDark">Keluar</button>
+      </div>
+    </header>
+    <nav id="nav-mobile" class="flex gap-1 overflow-x-auto border-b border-karanba-sand/60 bg-white px-3 py-2 lg:hidden" aria-label="Menu admin (ringkas)"></nav>
+
+    <main id="view" class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8" tabindex="-1"></main>
+  </div>
+
+  <dialog id="drawer" class="m-0 ml-auto mr-0 h-dvh max-h-none w-full max-w-3xl overflow-hidden bg-[#faf6ee] p-0 text-karanba-ink shadow-2xl backdrop:bg-karanba-ink/50"></dialog>
+  <dialog id="modal" class="m-auto w-[calc(100%-2rem)] max-w-md rounded-3xl bg-white p-0 text-karanba-ink shadow-2xl backdrop:bg-karanba-ink/50"></dialog>
+  <div id="toasts" class="pointer-events-none fixed inset-x-0 bottom-4 z-50 flex flex-col items-center gap-2 px-4" aria-live="polite"></div>
+</body>
+</html>

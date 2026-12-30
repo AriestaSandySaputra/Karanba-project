@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karanba | Snack Box, Lunch Box & Hampers</title>
+    <meta name="description" content="Karanba - Spread love through taste. Menyajikan Snack Box, Lunch Box, dan Hampers rumahan berkualitas premium, 100% halal, higienis, dan lezat.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans, Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        maroon: {
+                            50: '#FDF2F4',
+                            100: '#FBE5E9',
+                            200: '#F7C6CC',
+                            300: '#EE96A3',
+                            400: '#E15F74',
+                            500: '#C23249',
+                            600: '#9E2034',
+                            700: '#7A1C1C', // Primary CTA Maroon
+                            800: '#5C1215',
+                            900: '#430B0D',
+                        },
+                        ivory: {
+                            50: '#FFFEFB',
+                            100: '#FDFBF7', // Cream Base
+                            200: '#F9F4E8', // Accent Warm Ivory
+                            300: '#F0E6D2',
+                            400: '#E3D3B5',
+                            500: '#CBBA96',
+                            900: '#2A261F',
+                        },
+                        leafGreen: {
+                            500: '#4A7C38',
+                            600: '#3D682E'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -5px rgba(122, 28, 28, 0.08)',
+                        'card': '0 4px 20px rgba(0, 0, 0, 0.04)',
+                        'floating': '0 20px 40px rgba(122, 28, 28, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .glass-nav {
+            background: rgba(253, 251, 247, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .badge-pulse {
+            animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.85; transform: scale(1.03); }
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDFBF7;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #7A1C1C;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased selection:bg-maroon-700 selection:text-white">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-maroon-900 text-ivory-100 text-xs sm:text-sm py-2 px-4 text-center font-medium flex items-center justify-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+        <span>Menerima Pesanan Snack Box, Lunch Box & Hampers Spesial Acara Kantor, Syukuran & Hari Raya!</span>
+    </div>
+
+    <!-- STICKY NAVBAR -->
+    <header class="sticky top-0 z-50 glass-nav border-b border-ivory-300/60 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- BRAND LOGO PLACEHOLDER -->
+                <!-- BRAND LOGO -->
+                <div class="space-y-4">
+                    <div class="inline-flex items-center">
+                        <img
+                            src="./foto/logo karanba.png"
+                            alt="Karanba Logo"
+                            class="h-16 w-auto object-contain"
+                        >
+                    </div>
+                </div>
+
+                <!-- DESKTOP NAVIGATION -->
+                <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-gray-700">
+                    <a href="#home" class="hover:text-maroon-700 transition-colors">Beranda</a>
+                    <a href="#menu" class="hover:text-maroon-700 transition-colors">Katalog Produk</a>
+                    <a href="#keunggulan" class="hover:text-maroon-700 transition-colors">Keunggulan</a>
+                    <a href="#testimoni" class="hover:text-maroon-700 transition-colors">Ulasan Google</a>
+                </nav>
+
+                <!-- CTA BUTTON -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20%28silahkan%20isi%20orderannya%29%20bisa?" 
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="bg-maroon-700 hover:bg-maroon-800 text-white font-semibold px-6 py-2.5 rounded-full text-sm shadow-md hover:shadow-lg transition-all duration-300 flex items-center gap-2.5 group">
+                        <i class="fa-brands fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i>
+                        <span>Tanya Admin</span>
+                    </a>
+                </div>
+
+                <!-- MOBILE MENU TOGGLE -->
+                <div class="flex md:hidden">
+                    <button type="button" id="mobile-menu-btn" class="p-2 rounded-lg text-gray-700 hover:text-maroon-700 hover:bg-ivory-200 focus:outline-none" aria-label="Toggle menu">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon-open"></i>
+                        <i class="fa-solid fa-xmark text-xl hidden" id="menu-icon-close"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MOBILE DRAWER MENU -->
+        <div class="hidden md:hidden bg-ivory-100 border-b border-ivory-300 px-4 pt-2 pb-6 space-y-3" id="mobile-menu">
+            <a href="#home" class="block px-3 py-2 rounded-md font-medium text-gray-700 hover:bg-maroon-700 hover:text-white transition-colors">Beranda</a>
+            <a href="#menu" class="block px-3 py-2 rounded-md font-medium text-gray-700 hover:bg-maroon-700 hover:text-white transition-colors">Katalog Produk</a>
+            <a href="#keunggulan" class="block px-3 py-2 rounded-md font-medium text-gray-700 hover:bg-maroon-700 hover:text-white transition-colors">Keunggulan</a>
+            <a href="#testimoni" class="block px-3 py-2 rounded-md font-medium text-gray-700 hover:bg-maroon-700 hover:text-white transition-colors">Ulasan Google</a>
+            <div class="pt-2">
+                <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20%28silahkan%20isi%20orderannya%29%20bisa?" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="w-full bg-maroon-700 text-white font-semibold py-3 rounded-xl flex items-center justify-center gap-2 shadow-md">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Tanya Admin</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative bg-gradient-to-b from-ivory-100 via-ivory-50 to-white pt-10 pb-16 lg:pt-16 lg:pb-24 overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-maroon-100/40 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 -left-20 w-80 h-80 rounded-full bg-amber-100/50 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Left Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    
+                    <!-- Rating Badge -->
+                    <div class="inline-flex items-center gap-2 bg-ivory-200 border border-ivory-300 text-maroon-800 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold shadow-sm">
+                        <div class="flex text-amber-500 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-gray-700">Rating 5.0 di Google Review</span>
+                    </div>
+
+                    <!-- Headline -->
+                    <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-maroon-900 leading-[1.18]">
+                        Spread Love Through Taste dengan <span class="text-maroon-700 underline decoration-leafGreen-500 decoration-wavy decoration-2">Sajian Terbaik</span> Karanba.
+                    </h1>
+
+                    <!-- Paragraph -->
+                    <p class="text-gray-650 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed text-gray-600">
+                        Spesialis penyedia <strong>Snack Box, Lunch Box, dan Hampers</strong> bernutrisi, higienis, dan dikemas elegan. Solusi terbaik untuk acara kantor, rapat, arisan, hingga hantaran hari istimewa.
+                    </p>
+
+                    <!-- Features bullets -->
+                    <div class="grid grid-cols-3 gap-3 pt-2 max-w-xl mx-auto lg:mx-0 text-xs sm:text-sm font-medium text-gray-700">
+                        <div class="flex items-center justify-center lg:justify-start gap-2 bg-white/90 p-2.5 rounded-lg border border-ivory-300 shadow-sm">
+                            <i class="fa-solid fa-circle-check text-leafGreen-500"></i>
+                            <span>Snack Box</span>
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-2 bg-white/90 p-2.5 rounded-lg border border-ivory-300 shadow-sm">
+                            <i class="fa-solid fa-circle-check text-leafGreen-500"></i>
+                            <span>Lunch Box</span>
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-2 bg-white/90 p-2.5 rounded-lg border border-ivory-300 shadow-sm">
+                            <i class="fa-solid fa-circle-check text-leafGreen-500"></i>
+                            <span>Hampers</span>
+                        </div>
+                    </div>
+
+                    <!-- Hero CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20%28silahkan%20isi%20orderannya%29%20bisa?" 
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="w-full sm:w-auto bg-maroon-700 hover:bg-maroon-800 text-white font-bold px-8 py-4 rounded-xl text-base shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-3 badge-pulse">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>Tanya Admin via WhatsApp</span>
+                        </a>
+
+                        <a href="#menu" class="w-full sm:w-auto bg-ivory-200 hover:bg-ivory-300 text-maroon-900 border border-ivory-300 font-semibold px-6 py-4 rounded-xl text-base transition-colors flex items-center justify-center gap-2">
+                            <span>Lihat Produk</span>
+                            <i class="fa-solid fa-arrow-down text-sm"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Right Visual Section: Soft Aesthetic Photo Grid Collage (Inspired by reference) -->
+                <div class="lg:col-span-5 relative">
+                    <div class="grid grid-cols-2 gap-3 p-3 bg-white/80 backdrop-blur-md rounded-3xl shadow-floating border border-ivory-300">
+                        <div class="overflow-hidden rounded-2xl aspect-[4/5] shadow-sm group">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" 
+                                 alt="Karanba Lunch Box" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 filter brightness-[0.98]">
+                        </div>
+                        <div class="space-y-3 flex flex-col justify-between">
+                            <div class="overflow-hidden rounded-2xl aspect-[4/3] shadow-sm group">
+                                <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=500&q=80" 
+                                     alt="Karanba Snack Box" 
+                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 filter brightness-[0.98]">
+                            </div>
+                            <div class="overflow-hidden rounded-2xl aspect-[4/3] shadow-sm group">
+                                <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=500&q=80" 
+                                     alt="Karanba Hampers" 
+                                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 filter brightness-[0.98]">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT CATALOG SECTION (SNACK BOX, LUNCH BOX, HAMPERS) -->
+    <section id="menu" class="py-16 lg:py-24 bg-ivory-100 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-maroon-700 font-bold text-xs sm:text-sm tracking-wider uppercase bg-maroon-50 px-3.5 py-1.5 rounded-full border border-maroon-100 inline-block mb-3">
+                    Produk Unggulan
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-900">
+                    Katalog Layanan Karanba
+                </h2>
+                <p class="text-gray-600 mt-3 text-sm sm:text-base">
+                    Pilihan menu higienis, dibuat dengan bahan segar pilihan, dan dikemas siap saji untuk melengkapi acara Anda.
+                </p>
+            </div>
+
+            <!-- MENU FILTER TABS -->
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-10">
+                <button onclick="filterMenu('all')" class="menu-tab active bg-maroon-700 text-white font-medium text-xs sm:text-sm px-6 py-2.5 rounded-full shadow-sm transition-all">
+                    Semua Produk
+                </button>
+                <button onclick="filterMenu('snack')" class="menu-tab bg-white text-gray-700 hover:bg-ivory-200 border border-ivory-300 font-medium text-xs sm:text-sm px-6 py-2.5 rounded-full transition-all">
+                    Snack Box
+                </button>
+                <button onclick="filterMenu('lunch')" class="menu-tab bg-white text-gray-700 hover:bg-ivory-200 border border-ivory-300 font-medium text-xs sm:text-sm px-6 py-2.5 rounded-full transition-all">
+                    Lunch Box
+                </button>
+                <button onclick="filterMenu('hampers')" class="menu-tab bg-white text-gray-700 hover:bg-ivory-200 border border-ivory-300 font-medium text-xs sm:text-sm px-6 py-2.5 rounded-full transition-all">
+                    Hampers
+                </button>
+            </div>
+
+            <!-- MENU CARDS GRID -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- CARD 1: Snack Box -->
+<div class="menu-card category-snack bg-white rounded-3xl overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 border border-ivory-300 flex flex-col group">
+    <div class="relative h-56 bg-amber-50 overflow-hidden">
+        <img src="./foto/IMG_9740 17.57.52.JPG" 
+             alt="Snack Box Karanba" 
+             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <span class="absolute top-4 left-4 bg-maroon-700 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+            Praktis & Higienis
+        </span>
+    </div>
+    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+        <div>
+            <h3 class="font-serif font-bold text-xl text-maroon-900 mb-2">Snack Box Premium</h3>
+            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-3">
+                Kombinasi pilihan kue manis dan gurih rumahan berkualitas tinggi, dikemas rapi lengkap dengan air mineral. Sangat tepat untuk seminar, rapat, atau acara keluarga.
+            </p>
+            <ul class="text-xs text-gray-500 space-y-1">
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-leafGreen-500"></i> Lemper Ayam / Risoles Mayonaise</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-leafGreen-500"></i> Bolu Kukus / Pie Buah Segar</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-leafGreen-500"></i> Pilihan 2 Kue, 3 Kue, atau Custom</li>
+            </ul>
+        </div>
+        <div class="pt-4 border-t border-ivory-200 flex items-center justify-between">
+            <span class="text-xs font-semibold text-gray-500">Custom sesuai budget</span>
+            <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20Snack%20Box%20bisa?" 
+               target="_blank"
+               class="bg-maroon-700 hover:bg-maroon-800 text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-colors flex items-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Pesan via WhatsApp</span>
+            </a>
+        </div>
+    </div>
+</div>
+
+                <!-- CARD 2: Lunch Box -->
+<div class="menu-card category-lunch bg-white rounded-3xl overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 border border-ivory-300 flex flex-col group">
+    <div class="relative h-56 bg-amber-50 overflow-hidden">
+        <img src="./foto/IMG_3186.JPG" 
+             alt="Lunch Box Karanba" 
+             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <span class="absolute top-4 left-4 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+            Favorit Acara
+        </span>
+    </div>
+    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+        <div>
+            <h3 class="font-serif font-bold text-xl text-maroon-900 mb-2">Lunch Box Premium</h3>
+            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-3">
+                Paket makan siang komplit dengan nasi hangat, olahan ayam bakar/goreng rempah, lauk pendamping, tumisan segar, dan sambal khas Karanba yang lezat.
+            </p>
+            <ul class="text-xs text-gray-500 space-y-1">
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-leafGreen-500"></i> Ayam Bakar Madu / Ayam Lengkuas</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-leafGreen-500"></i> Orek Tempe & Tahu Goreng</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-leafGreen-500"></i> Sambal Terasi & Kerupuk Renyah</li>
+            </ul>
+        </div>
+        <div class="pt-4 border-t border-ivory-200 flex items-center justify-between">
+            <span class="text-xs font-semibold text-gray-500">Custom lauk pilihanmu</span>
+            <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20Lunch%20Box%20bisa?" 
+               target="_blank"
+               class="bg-maroon-700 hover:bg-maroon-800 text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-colors flex items-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Pesan via WhatsApp</span>
+            </a>
+        </div>
+    </div>
+</div>
+
+                <!-- CARD 3: Hampers -->
+<div class="menu-card category-hampers bg-white rounded-3xl overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 border border-ivory-300 flex flex-col group">
+    <div class="relative h-56 bg-amber-50 overflow-hidden">
+        <img src="./foto/3a0bafca-38d8-4ca1-8874-9a5ee95e7377.JPG" 
+             alt="Hampers Premium Karanba" 
+             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <span class="absolute top-4 left-4 bg-emerald-700 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+            Eksklusif & Elegant
+        </span>
+    </div>
+    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+        <div>
+            <h3 class="font-serif font-bold text-xl text-maroon-900 mb-2">Hampers Spesial Acara</h3>
+            <p class="text-xs sm:text-sm text-gray-600 leading-relaxed mb-3">
+                Bingkisan cantik berisi kue bolu premium, kukis rumahan, atau tumpeng hantaran estetik. Dilengkapi box pita dan ucapan khusus untuk kerabat & kolega.
+            </p>
+            <ul class="text-xs text-gray-500 space-y-1">
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-leafGreen-500"></i> Bolu Keju / Bolu Gulung Lembut</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-leafGreen-500"></i> Box Exclusive + Kartu Ucapan Custom</li>
+                <li class="flex items-center gap-1.5"><i class="fa-solid fa-check text-leafGreen-500"></i> Cocok Untuk Hari Raya & Event Spesial</li>
+            </ul>
+        </div>
+        <div class="pt-4 border-t border-ivory-200 flex items-center justify-between">
+            <span class="text-xs font-semibold text-gray-500">Kemasan Premium</span>
+            <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20Hampers%20Spesial%20bisa?" 
+               target="_blank"
+               class="bg-maroon-700 hover:bg-maroon-800 text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-colors flex items-center gap-1.5">
+                <i class="fa-brands fa-whatsapp text-sm"></i>
+                <span>Pesan via WhatsApp</span>
+            </a>
+        </div>
+    </div>
+</div>
+
+            </div>
+
+            <!-- Custom Order Banner -->
+            <div class="mt-12 bg-white rounded-3xl p-6 sm:p-8 border border-ivory-300 shadow-card text-center md:flex md:items-center md:justify-between max-w-5xl mx-auto">
+                <div class="text-left mb-4 md:mb-0">
+                    <h4 class="font-bold text-maroon-900 text-lg">Punya Budget Khusus untuk Acara Anda?</h4>
+                    <p class="text-xs sm:text-sm text-gray-600 mt-1">Kami siap bantu menyesuaikan variasi menu Snack Box, Lunch Box, atau Hampers sesuai budget Anda.</p>
+                </div>
+                <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20%28silahkan%20isi%20orderannya%29%20bisa?" 
+                   target="_blank" 
+                   class="inline-flex items-center gap-2.5 bg-maroon-700 hover:bg-maroon-800 text-white font-semibold px-6 py-3 rounded-xl text-sm transition-colors shadow">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Tanya Admin</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION (GOOGLE REVIEWS) -->
+    <section id="testimoni" class="py-16 lg:py-24 bg-ivory-100 border-y border-ivory-300 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Header with Google Reviews Badge -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-2">
+                        <i class="fa-brands fa-google text-red-500 text-xl"></i>
+                        <span class="text-xs font-bold text-gray-600 uppercase tracking-wider">Ulasan Google Maps Official</span>
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-900">
+                        Apa Kata Pelanggan Karanba?
+                    </h2>
+                </div>
+
+                <div class="mt-4 md:mt-0 flex items-center gap-4 bg-white px-5 py-3 rounded-2xl border border-ivory-300 shadow-sm">
+                    <div class="text-center">
+                        <span class="text-2xl font-extrabold text-maroon-900 block leading-none">5.0</span>
+                        <div class="flex text-amber-400 text-xs mt-1">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="text-xs border-l border-gray-200 pl-4 text-gray-600">
+                        <p class="font-bold text-gray-800">Rating Kepuasan</p>
+                        <p>Karanba Snackbox, Lunch Box, & Hampers</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- REVIEWS GRID -->
+            <div class="grid md:grid-cols-3 gap-6">
+                
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-ivory-300 shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-maroon-700 text-white font-bold flex items-center justify-center text-sm">
+                                    S
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-gray-900">Shafira Puspandari</h4>
+                                    <p class="text-[11px] text-gray-400">Google Reviewer</p>
+                                </div>
+                            </div>
+                            <div class="flex text-amber-400 text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gray-600 italic leading-relaxed">
+                            "Pesen 3 jenis snack dari karanba buat acara kantor, snacknya enak-enak, dan terjangkau harganya untuk ukuran jakarta, pengirimannya juga tepat waktu. Terima kasih ya sukses selalu"
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-ivory-200 flex items-center justify-between text-[11px] text-gray-400">
+                        <span>Pemesanan: Snack Box untuk meeting kantor</span>
+                        <i class="fa-solid fa-circle-check text-leafGreen-500"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-ivory-300 shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-amber-600 text-white font-bold flex items-center justify-center text-sm">
+                                    B
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-gray-900">Bilqishia Shehada</h4>
+                                    <p class="text-[11px] text-gray-400">Google Reviewer</p>
+                                </div>
+                            </div>
+                            <div class="flex text-amber-400 text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gray-600 italic leading-relaxed">
+                            "Hampers bolu marmer dan cookies dari Karanba estetik banget kemasannya. Penerima suka sekali karena bolunya empuk wangi butter alami dan rasanya pas nggak kemanisan."
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-ivory-200 flex items-center justify-between text-[11px] text-gray-400">
+                        <span>Pemesanan: Snackbox untuk meeting kantor</span>
+                        <i class="fa-solid fa-circle-check text-leafGreen-500"></i>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-ivory-300 shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-full bg-emerald-700 text-white font-bold flex items-center justify-center text-sm">
+                                    B
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-gray-900">Puspita Eka wijayanti</h4>
+                                    <p class="text-[11px] text-gray-400">Google Reviewer</p>
+                                </div>
+                            </div>
+                            <div class="flex text-amber-400 text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-xs sm:text-sm text-gray-600 italic leading-relaxed">
+                            "Rasa enak , admin fast respon, pengantaran tepat waktu."
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-ivory-200 flex items-center justify-between text-[11px] text-gray-400">
+                        <span>Pemesanan: Snack Box akad</span>
+                        <i class="fa-solid fa-circle-check text-leafGreen-500"></i>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- View All Google Reviews Link -->
+            <div class="text-center mt-10">
+                <a href="https://www.google.com/maps/place/Karanba+%7C+Snack+box,+nasi+box,+tumpeng+mini,+dan+bolu/@-6.3386733,106.8725467,960m/data=!3m1!1e3!4m8!3m7!1s0x2e69edb330e4efa7:0x8964dd9ba789b32d!8m2!3d-6.3386733!4d106.8725467!9m1!1b1!16s%2Fg%2F11hqncj1lx?entry=ttu&g_ep=EgoyMDI2MTEwOS4wIKXMDSoASAFQAw%3D%3D" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 text-maroon-700 hover:text-maroon-900 font-bold text-sm hover:underline">
+                    <span>Lihat Seluruh Ulasan di Google Maps</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BIG BOTTOM CTA BANNER -->
+    <section class="py-16 bg-maroon-900 text-ivory-100 relative overflow-hidden">
+        <div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-maroon-700/50 blur-2xl pointer-events-none"></div>
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-6">
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">
+                Siap Menghidangkan Cita Rasa Rumahan Spesial di Acara Anda?
+            </h2>
+            <p class="text-ivory-200 text-sm sm:text-base max-w-2xl mx-auto">
+                Hubungi tim Karanba sekarang untuk pemesanan Snack Box, Lunch Box, atau Hampers pilihan Anda.
+            </p>
+            <div class="pt-2">
+                <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20%28silahkan%20isi%20orderannya%29%20bisa?" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-4 rounded-full text-base shadow-xl transition-all transform hover:scale-105">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>Tanya Admin via WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    
+<!-- FAQ SECTION -->
+<section id="faq" class="py-16 lg:py-24 bg-ivory-100">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- FAQ HEADER -->
+        <div class="text-center mb-10">
+            <span class="text-maroon-700 font-bold text-xs sm:text-sm tracking-wider uppercase bg-maroon-50 px-3.5 py-1.5 rounded-full border border-maroon-100 inline-block mb-3">
+                Frequently Asked Questions
+            </span>
+
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-900">
+                Pertanyaan yang Sering Diajukan Customer Kami
+            </h2>
+
+            <p class="text-gray-600 mt-3 text-sm sm:text-base">
+                Belum menemukan jawabannya? Tanyakan langsung ke admin kami via WhatsApp.
+            </p>
+        </div>
+
+        <!-- FAQ LIST -->
+        <div class="space-y-3">
+
+            <!-- FAQ 1 -->
+            <div class="bg-white border border-ivory-300 rounded-2xl shadow-card overflow-hidden">
+                <button type="button" onclick="toggleFaq(this)" aria-expanded="false"
+                    class="w-full flex items-center justify-between gap-4 text-left px-5 py-4 font-semibold text-sm sm:text-base text-maroon-900 hover:bg-ivory-100 transition-colors">
+                    <span>Bagaimana cara memesan di Karanba?</span>
+                    <i class="fa-solid fa-chevron-down text-xs text-maroon-700 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                    Klik tombol "Tanya Admin" atau "Pesan via WhatsApp" di halaman ini, lalu sampaikan jenis pesanan, jumlah porsi, tanggal, dan alamat pengiriman. Admin kami akan membantu menyusun pesananmu.
+                </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="bg-white border border-ivory-300 rounded-2xl shadow-card overflow-hidden">
+                <button type="button" onclick="toggleFaq(this)" aria-expanded="false"
+                    class="w-full flex items-center justify-between gap-4 text-left px-5 py-4 font-semibold text-sm sm:text-base text-maroon-900 hover:bg-ivory-100 transition-colors">
+                    <span>Apa saja yang bisa dipesan?</span>
+                    <i class="fa-solid fa-chevron-down text-xs text-maroon-700 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                    Karanba menyediakan Snack Box, Lunch Box, dan Hampers untuk berbagai acara seperti rapat kantor, seminar, arisan, syukuran, dan Hari Raya.
+                </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="bg-white border border-ivory-300 rounded-2xl shadow-card overflow-hidden">
+                <button type="button" onclick="toggleFaq(this)" aria-expanded="false"
+                    class="w-full flex items-center justify-between gap-4 text-left px-5 py-4 font-semibold text-sm sm:text-base text-maroon-900 hover:bg-ivory-100 transition-colors">
+                    <span>Apakah menu dan isinya bisa disesuaikan dengan budget?</span>
+                    <i class="fa-solid fa-chevron-down text-xs text-maroon-700 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                    Bisa. Variasi menu Snack Box, Lunch Box, maupun Hampers dapat disesuaikan dengan budget dan kebutuhan acaramu. Sampaikan saja ke admin kami.
+                </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="bg-white border border-ivory-300 rounded-2xl shadow-card overflow-hidden">
+                <button type="button" onclick="toggleFaq(this)" aria-expanded="false"
+                    class="w-full flex items-center justify-between gap-4 text-left px-5 py-4 font-semibold text-sm sm:text-base text-maroon-900 hover:bg-ivory-100 transition-colors">
+                    <span>Apakah bisa pesan dadakan?</span>
+                    <i class="fa-solid fa-chevron-down text-xs text-maroon-700 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                    Belum kak, karanba belum ready stock ya. Untuk pemesanan sangat disarankan H-1 hari (18 jam). Jika jumlah order banyak bisa jauh-jauh hari dan bisa di diskusikan dengan admin.
+                </div>
+            </div>
+
+            <!-- FAQ 5 -->
+            <div class="bg-white border border-ivory-300 rounded-2xl shadow-card overflow-hidden">
+                <button type="button" onclick="toggleFaq(this)" aria-expanded="false"
+                    class="w-full flex items-center justify-between gap-4 text-left px-5 py-4 font-semibold text-sm sm:text-base text-maroon-900 hover:bg-ivory-100 transition-colors">
+                    <span>Berapa minimal pemesanan dan kapan sebaiknya memesan?</span>
+                    <i class="fa-solid fa-chevron-down text-xs text-maroon-700 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                    Minimal order 15 pax untuk snack box dan lunch box. untuk hampers dan kue besar bisa satuan. Untuk pemesanan baiknya H-1 maksimal. Hubungi admin via WhatsApp dengan tanggal acaramu untuk info terbaru.
+                </div>
+            </div>
+
+            <!-- FAQ 6 -->
+            <div class="bg-white border border-ivory-300 rounded-2xl shadow-card overflow-hidden">
+                <button type="button" onclick="toggleFaq(this)" aria-expanded="false"
+                    class="w-full flex items-center justify-between gap-4 text-left px-5 py-4 font-semibold text-sm sm:text-base text-maroon-900 hover:bg-ivory-100 transition-colors">
+                    <span>Apakah bisa dikirim ke lokasi acara dan berapa biayanya?</span>
+                    <i class="fa-solid fa-chevron-down text-xs text-maroon-700 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                    Pengiriman tersedia. Jangkauan dan biaya antar menyesuaikan lokasi, jadi mohon kirim alamat acaramu ke admin untuk dicek. dan ada diskon ongkir untuk pemesanan minimal 100 pax atau invoice sebesar 1 juta rupiah.
+                </div>
+            </div>
+
+            <!-- FAQ 7 -->
+            <div class="bg-white border border-ivory-300 rounded-2xl shadow-card overflow-hidden">
+                <button type="button" onclick="toggleFaq(this)" aria-expanded="false"
+                    class="w-full flex items-center justify-between gap-4 text-left px-5 py-4 font-semibold text-sm sm:text-base text-maroon-900 hover:bg-ivory-100 transition-colors">
+                    <span>Jam berapa admin Karanba melayani?</span>
+                    <i class="fa-solid fa-chevron-down text-xs text-maroon-700 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                    Kami buka setiap hari pukul 07.00 - 21.00 WIB.
+                </div>
+            </div>
+
+            <!-- FAQ 8 -->
+            <div class="bg-white border border-ivory-300 rounded-2xl shadow-card overflow-hidden">
+                <button type="button" onclick="toggleFaq(this)" aria-expanded="false"
+                    class="w-full flex items-center justify-between gap-4 text-left px-5 py-4 font-semibold text-sm sm:text-base text-maroon-900 hover:bg-ivory-100 transition-colors">
+                    <span>Varian apa yang paling diminati?</span>
+                    <i class="fa-solid fa-chevron-down text-xs text-maroon-700 transition-transform duration-300"></i>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                    Silahkan tanyakan ke admin untuk varian favourite pelanggan di karanba.
+                </div>
+            </div>
+</section>
+
+<!-- FAQ JAVASCRIPT -->
+<script>
+    function toggleFaq(button) {
+        const answer = button.nextElementSibling;
+        const isOpen = !answer.classList.contains('hidden');
+
+        // Close all FAQ answers
+        document.querySelectorAll('#faq .faq-answer').forEach(item => {
+            item.classList.add('hidden');
+        });
+
+        // Reset all arrow icons
+        document.querySelectorAll('#faq button').forEach(item => {
+            item.setAttribute('aria-expanded', 'false');
+            const icon = item.querySelector('i');
+            if (icon) {
+                icon.classList.remove('rotate-180');
+            }
+        });
+
+        // Open selected FAQ
+        if (!isOpen) {
+            answer.classList.remove('hidden');
+            button.setAttribute('aria-expanded', 'true');
+
+            const icon = button.querySelector('i');
+            if (icon) {
+                icon.classList.add('rotate-180');
+            }
+        }
+    }
+</script>
+<!-- OUR CLIENTS / OUR CUSTOMERS SECTION -->
+<section id="our-customers" class="py-16 lg:py-24 bg-white border-t border-ivory-300 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-maroon-700 font-bold text-xs sm:text-sm tracking-wider uppercase bg-maroon-50 px-3.5 py-1.5 rounded-full border border-maroon-100 inline-block mb-3">
+                Trusted Partners
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon-900">
+                Our Customer
+            </h2>
+            <p class="text-gray-600 mt-3 text-sm sm:text-base">
+                Beberapa instansi, perusahaan, dan pelanggan setia yang telah mempercayakan kebutuhan konsumsi acaranya kepada Karanba.
+            </p>
+        </div>
+
+        <!-- Clean Grid Without Boxes (Logos with Names) -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 sm:gap-10 items-center justify-center">
+            
+            <!-- Client 1 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Fastrata Buana.png" alt="Fastrata Buana" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Fastrata Buana</span>
+            </div>
+
+            <!-- Client 2 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Logo EHI.png" alt="EHI" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Exeins Health Initiatives</span>
+            </div>
+
+            <!-- Client 3 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/logoKAG.png" alt="KAG" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Kapal Api Global</span>
+            </div>
+
+            <!-- Client 4 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/logo-pu.png" alt="Kementerian PUPR" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Kementerian PUPR</span>
+            </div>
+
+            <!-- Client 5 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/morula_ivf_jakarta_logo.png" alt="Morula IVF Jakarta" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Morula IVF Jakarta</span>
+            </div>
+
+            <!-- Client 6 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Pusat riset molecular biologi eijkman.jpg" alt="Eijkman Institute" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Pusat Riset Biologi Molecular Eijkman</span>
+            </div>
+
+            <!-- Client 7 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/img-sequis-logo.png" alt="Sequis Life" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Sequis Life</span>
+            </div>
+
+            <!-- Client 8 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/logo WCK.png" alt="World Central Kitchen" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Wijaya Kusuma Contractor</span>
+            </div>
+
+            <!-- Client 9 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/logo-kementerian-perdagangan.jpeg" alt="Kementerian Perdagangan" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Kementerian Perdagangan</span>
+            </div>
+
+            <!-- Client 10 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/logo saka coffee.jpeg" alt="Saka Coffee" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Saka Coffee</span>
+            </div>
+
+            <!-- Client 11 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/logo-kementerian ketenagakerjaan.png" alt="Kementerian Ketenagakerjaan" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Kementerian Tenagakerja RI</span>
+            </div>
+
+            <!-- Client 12 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Logo sekolahMu.png" alt="Sekolah.mu" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Sekolah.mu</span>
+            </div>
+
+            <!-- Client 13 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/RSU Bunda.png" alt="RSU Bunda" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">RSU Bunda jakarta</span>
+            </div>
+
+            <!-- Client 14 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Logo_Politeknik_Ketenagakerjaan.png" alt="Politeknik Ketenagakerjaan" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Politeknik Kesehatan Ketenagakerjaan</span>
+            </div>
+
+            <!-- Client 15 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/logo_kemlu.png" alt="Kementerian Luar Negeri" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Kementerian Luar Negeri RI</span>
+            </div>
+
+            <!-- Client 16 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Pustekinfo dpr ri logo.jpg" alt="Pustekinfo DPR RI" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Pustekinfo DPR RI</span>
+            </div>
+
+            <!-- Client 17 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Perguruan-Tinggi-Ilmu-Al-Quran-Jakarta.jpg" alt="PTIQ Jakarta" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Universitas PTIQ Jakarta</span>
+            </div>
+
+            <!-- Client 18 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/lg-655da1e45324b-lion-parcel.png" alt="Lion Parcel" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Lion Parcel</span>
+            </div>
+
+            <!-- Client 19 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/PT seribu pesona indonesia.png" alt="Seribu Pesona Indonesia" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Seribu Pesona Indonesia</span>
+            </div>
+
+            <!-- Client 20 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Patrari jaya utama logo.jpeg" alt="Patrari Jaya Utama" class="max-h-14 w-auto object-contain filter grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Patrari Jaya Utama</span>
+            </div>
+
+            <!-- Client 21 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Logo kemnaker Corpu.png" alt="Kemnaker Corpu" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Kemnaker Corpu</span>
+            </div>
+
+            <!-- Client 22 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/acm.png" alt="ACM" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Asia Cipta Management</span>
+            </div>
+
+            <!-- Client 23 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Logo mabes TNI.png" alt="Mabes TNI" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Mabes TNI</span>
+            </div>
+
+            <!-- Client 24 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/PSG Group.png" alt="PSG Group" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">PSG Group</span>
+            </div>
+
+            <!-- Client 25 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Logo Indolakto.png" alt="Indolakto" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Indolakto</span>
+            </div>
+
+            <!-- Client 26 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/ditjen-pktn-logo-scaled-e1792743697548-1024x257.png" alt="Ditjen PKTN" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Ditjen PKTN</span>
+            </div>
+
+            <!-- Client 27 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Logo jasamarga.png" alt="Jasa Marga" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Jasa Marga</span>
+            </div>
+
+            <!-- Client 28 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/logoBHP_fix.png" alt="BHP" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Berca Hardyaperkasa</span>
+            </div>
+
+            <!-- Client 29 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Logo UI.png" alt="Universitas Indonesia" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Universitas Indonesia</span>
+            </div>
+
+            <!-- Client 30 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/OJK_Logo.png" alt="OJK" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Otoritas Jasa Keuangan</span>
+            </div>
+
+            <!-- Client 31 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Logo DJP.jpg" alt="DJP" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Direktoral Jendral Pajak</span>
+            </div>
+
+            <!-- Client 32 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Intertek_Logo.png" alt="Intertek" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Intertek</span>
+            </div>
+
+            <!-- Client 33 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Logo mitra umat.jpeg" alt="Mitra Umat" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">Mitra Umat</span>
+            </div>
+
+            <!-- Client 34 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/ST-Telemedia-Marketplace-Logo.png" alt="ST Telemedia" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">ST Telemedia</span>
+            </div>
+
+            <!-- Client 35 -->
+            <div class="flex flex-col items-center text-center group">
+                <div class="h-16 flex items-center justify-center mb-2 p-2">
+                    <img src="./foto/client/Logo UBC Indonesia.png" alt="UBC Indonesia" class="max-h-14 w-auto object-contain filter brightness-50 contrast-150 grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300">
+                </div>
+                <span class="text-[11px] font-semibold text-gray-600 group-hover:text-maroon-700 transition-colors">UBC Indonesia</span>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <!-- FOOTER WITH LINKS (SIMPLIFIED & WARM BROWN BASE) -->
+<footer class="bg-ivory-200 text-gray-800 pt-16 pb-12 border-t border-ivory-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Main Footer Content Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-ivory-300/80 items-center">
+            
+            <!-- Column 1: Brand Logo & Tagline (Col span 4) -->
+            <div class="md:col-span-4 space-y-4">
+                <div class="inline-flex items-center">
+                    <img src="./foto/logo karanba.png" alt="Karanba Logo" class="h-14 w-auto object-contain">
+                </div>
+                <p class="text-xs text-gray-600 leading-relaxed max-w-sm">
+                    
+                </p>Penyedia Snack Box, Lunch Box, dan Hampers rumahan berkualitas premium, 100% halal, higienis, dan lezat. Spread love through taste.
+            </div>
+
+            <!-- Column 2: Customer Center / Contact (Col span 4) -->
+            <div class="md:col-span-4 space-y-3">
+                <h4 class="font-serif font-bold text-sm text-maroon-900 tracking-wider uppercase">Customer Center</h4>
+                <ul class="space-y-2.5 text-xs text-gray-700">
+                    <li class="flex items-start gap-2.5">
+                        <i class="fa-solid fa-location-dot text-maroon-700 text-sm mt-0.5"></i>
+                        <span>Ciracas, Jakarta Timur, DKI Jakarta</span>
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                        <i class="fa-brands fa-whatsapp text-emerald-700 text-sm"></i>
+                        <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20%28silahkan%20isi%20orderannya%29%20bisa?" target="_blank" class="hover:text-maroon-700 font-medium">0896-1304-2484 (Tanya Admin)</a>
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                        <i class="fa-solid fa-clock text-amber-800 text-sm"></i>
+                        <span>Buka Setiap Hari: 07.00 - 21.00 WIB</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Social Media Icons (Col span 4) -->
+            <div class="md:col-span-4 flex flex-col md:items-end justify-center space-y-3">
+                <h4 class="font-serif font-bold text-sm text-maroon-900 tracking-wider uppercase md:text-right">Ikuti Kami</h4>
+                <div class="flex items-center gap-3">
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/karanba.co/" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-10 h-10 rounded-full bg-ivory-300 hover:bg-maroon-700 hover:text-white text-gray-800 flex items-center justify-center transition-all shadow-sm"
+                       aria-label="Instagram Karanba">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                    </a>
+                    <!-- WhatsApp -->
+                    <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20%28silahkan%20isi%20orderannya%29%20bisa?" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-10 h-10 rounded-full bg-ivory-300 hover:bg-emerald-600 hover:text-white text-gray-800 flex items-center justify-center transition-all shadow-sm"
+                       aria-label="WhatsApp Karanba">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                    </a>
+                    <!-- Google Maps -->
+                    <a href="https://maps.app.goo.gl/cdnswkC454QoiRYw7" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-10 h-10 rounded-full bg-ivory-300 hover:bg-red-600 hover:text-white text-gray-800 flex items-center justify-center transition-all shadow-sm"
+                       aria-label="Google Maps Karanba">
+                        <i class="fa-solid fa-location-dot text-base"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Copyright Footer Bottom -->
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-600 gap-4">
+            <p>&copy; <span id="year"></span> Karanba. All rights reserved.</p>
+            <div class="flex items-center gap-4 text-gray-600">
+                <span>Spread love through taste</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- FLOATING WHATSAPP BUTTON (BOTTOM RIGHT) -->
+<a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20%28silahkan%20isi%20orderannya%29%20bisa?" 
+   target="_blank"
+   rel="noopener noreferrer"
+   class="fixed bottom-6 right-6 z-50 bg-emerald-600 hover:bg-emerald-700 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-floating hover:scale-110 transition-transform duration-300"
+   aria-label="Tanya Admin via WhatsApp">
+    <i class="fa-brands fa-whatsapp text-3xl"></i>
+</a>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIconOpen = document.getElementById('menu-icon-open');
+        const menuIconClose = document.getElementById('menu-icon-close');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            menuIconOpen.classList.toggle('hidden');
+            menuIconClose.classList.toggle('hidden');
+        });
+
+        // Menu Filter
+        function filterMenu(category) {
+            const cards = document.querySelectorAll('.menu-card');
+            const tabs = document.querySelectorAll('.menu-tab');
+
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-maroon-700', 'text-white');
+                tab.classList.add('bg-white', 'text-gray-700');
+            });
+            event.currentTarget.classList.remove('bg-white', 'text-gray-700');
+            event.currentTarget.classList.add('bg-maroon-700', 'text-white');
+
+            cards.forEach(card => {
+                if (category === 'all') {
+                    card.style.display = 'flex';
+                } else {
+                    if (card.classList.contains('category-' + category)) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>

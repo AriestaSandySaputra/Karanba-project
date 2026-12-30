@@ -1,0 +1,8 @@
+.env
+/bin/
+/uploads/*
+!/uploads/.gitkeep
+node_modules/
+*.test
+*.out
+web/static/*.map

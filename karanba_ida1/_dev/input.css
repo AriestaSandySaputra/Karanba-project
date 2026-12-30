@@ -1,0 +1,125 @@
+/* Source for assets/styles.css - rebuild with the command in BACA-DULU.txt */
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url('./fonts/plus-jakarta-sans-400.woff2') format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;font-display:swap;src:url('./fonts/plus-jakarta-sans-500.woff2') format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;font-display:swap;src:url('./fonts/plus-jakarta-sans-600.woff2') format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url('./fonts/plus-jakarta-sans-700.woff2') format('woff2')}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;font-display:swap;src:url('./fonts/plus-jakarta-sans-800.woff2') format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url('./fonts/playfair-display-600.woff2') format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url('./fonts/playfair-display-700.woff2') format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:800;font-display:swap;src:url('./fonts/playfair-display-800.woff2') format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:600;font-display:swap;src:url('./fonts/playfair-display-600-italic.woff2') format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:700;font-display:swap;src:url('./fonts/playfair-display-700-italic.woff2') format('woff2')}
+
+@tailwind base;
+@tailwind components;
+
+html, body { overflow-x: clip; }
+.icon { width: 1em; height: 1em; fill: currentColor; vertical-align: -0.125em; overflow: visible; }
+.scrollbar-none { scrollbar-width: none; -ms-overflow-style: none; }
+.scrollbar-none::-webkit-scrollbar { display: none; }
+.glass-nav {
+    background: rgba(253, 251, 247, 0.95);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+.badge-pulse {
+    animation: pulse-ring 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+@keyframes pulse-ring {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.92; transform: scale(1.025); }
+}
+
+/* Seamless Hero 5-Photo Zoom In & Zoom Out Animation */
+@keyframes heroZoomIn {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.13);
+    }
+}
+@keyframes heroZoomOut {
+    0% {
+        transform: scale(1.13);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+.hero-slide-img {
+    transform: scale(1);
+    transition: opacity 0.9s ease-in-out;
+    will-change: transform, opacity;
+}
+.hero-slide-img.is-zoom-in {
+    animation: heroZoomIn 5.2s ease-in-out forwards;
+}
+.hero-slide-img.is-zoom-out {
+    animation: heroZoomOut 5.2s ease-in-out forwards;
+}
+.hero-slide-img.is-paused {
+    animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+    .hero-slide-img.is-zoom-in,
+    .hero-slide-img.is-zoom-out {
+        animation: none;
+        transform: scale(1);
+    }
+}
+
+@keyframes marquee-left {
+    0% {
+        transform: translate3d(0%, 0, 0);
+    }
+    100% {
+        transform: translate3d(-50%, 0, 0);
+    }
+}
+@keyframes marquee-right {
+    0% {
+        transform: translate3d(-50%, 0, 0);
+    }
+    100% {
+        transform: translate3d(0%, 0, 0);
+    }
+}
+.animate-marquee-left {
+    display: flex;
+    width: max-content;
+    animation: marquee-left 50s linear infinite;
+    will-change: transform;
+}
+.animate-marquee-right {
+    display: flex;
+    width: max-content;
+    animation: marquee-right 55s linear infinite;
+    will-change: transform;
+}
+.marquee-wrapper:hover .animate-marquee-left,
+.marquee-wrapper:hover .animate-marquee-right {
+    animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+    .animate-marquee-left,
+    .animate-marquee-right {
+        animation: none;
+        flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+    }
+}
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #FDFBF7;
+}
+::-webkit-scrollbar-thumb {
+    background: #7A1C1C;
+    border-radius: 4px;
+}
+
+@tailwind utilities;

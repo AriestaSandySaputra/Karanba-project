@@ -1,0 +1,17 @@
+KARANBA - WEBSITE + DASHBOARD ADMIN
+
+1. Salin folder "Foto" Anda ke dalam folder ini (sejajar dengan index.html).
+2. Drag FOLDER ini (bukan zip) ke https://app.netlify.com/drop
+3. Website : alamat-anda.netlify.app
+   Admin   : alamat-anda.netlify.app/admin/
+
+CARA MEMPERBARUI MENU/FOTO LEWAT ADMIN
+- Buka /admin/, ubah menu, harga, foto, atau logo pelanggan.
+- Menu "Publikasi" > Unduh paket pembaruan (.zip).
+- Ekstrak zip ke folder ini (timpa assets/data.js, dan folder Foto menerima foto baru).
+- Drag ulang seluruh folder ke Netlify Drop.
+
+PENTING
+- Data admin tersimpan di browser yang dipakai. Unduh cadangan di Pengaturan secara berkala.
+- Admin belum memakai login. Lindungi halaman /admin/ (mis. Cloudflare Access) sebelum dipakai publik.
+- Jangan masukkan package.json ke folder ini (Netlify akan mencoba build dan gagal).

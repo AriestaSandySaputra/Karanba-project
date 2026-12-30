@@ -1,0 +1,31 @@
+KARANBA - FOLDER SIAP DEPLOY (NETLIFY)
+=======================================
+
+ISI FOLDER
+  index.html          Halaman utama
+  assets/styles.css   CSS Tailwind yang sudah di-build (tidak ada Tailwind CDN)
+  assets/app.js       Semua JavaScript (slideshow, bahasa, FAQ, menu)
+  assets/fonts/       Font Plus Jakarta Sans & Playfair Display (self-hosted, tidak ambil dari Google)
+  foto/               Foto produk + foto/client/ untuk logo klien  <-- isi dengan foto kamu
+  _headers            Header keamanan + cache untuk Netlify
+  netlify.toml        Konfigurasi Netlify (tanpa build command)
+  _dev/               Sumber CSS. Hanya dipakai kalau mau build ulang CSS. Boleh ikut di-upload.
+
+SEBELUM DEPLOY - WAJIB DICEK
+  1. Nama folder foto harus huruf kecil: "foto" (bukan "Foto").
+     Server Netlify membedakan huruf besar/kecil. Di Windows terlihat jalan, di Netlify gambar akan hilang.
+  2. Nama file di dalam foto/ harus persis sama dengan di index.html, termasuk huruf besar/kecil
+     dan ekstensi (contoh: snackbox1.JPG, bukan snackbox1.jpg).
+
+CARA DEPLOY
+  - Cara cepat: buka https://app.netlify.com/drop lalu seret seluruh folder ini ke sana.
+  - Cara rapi: simpan folder ini di GitHub, hubungkan ke Netlify. Setiap push = otomatis deploy.
+
+KALAU MENGUBAH KONTEN
+  - Ubah teks / foto di index.html: langsung deploy ulang, tidak perlu build.
+  - Ubah teks terjemahan (ID/EN): edit bagian "translations" di assets/app.js.
+  - Menambah CLASS TAILWIND BARU yang belum pernah dipakai: CSS harus di-build ulang.
+    Butuh Node.js. Jalankan dari folder ini:
+      npx tailwindcss@3 -c _dev/tailwind.config.js -i _dev/input.css -o assets/styles.css --minify
+  - Setiap kali styles.css atau app.js berubah, ganti angka ?v=20261202 di index.html
+    (misalnya jadi ?v=20261215) supaya browser pengunjung mengambil versi baru.

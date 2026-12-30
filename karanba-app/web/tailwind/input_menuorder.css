@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* Tailwind memindai file ini untuk class yang dipakai */
+@source "../order-menu.html";
+@source "../static/app-menuorder.js";
+
+/* Token warna & font brand Karanba */
+@theme {
+  --color-brand: #7A1F1F;
+  --color-brand-soft: #F6E7E4;
+  --color-cream: #FBF6EE;
+  --color-sand: #F4EADB;
+  --color-line: #EADFCC;
+  --color-line-strong: #D9C7AC;
+  --color-ink: #2B1B17;
+  --color-muted: #6E5D52;
+  --color-body: #4A3A30;
+  --color-ok: #2E6B3F;
+  --color-ok-soft: #E3F0E5;
+  --color-warn: #8A2A12;
+  --color-warn-soft: #FBE4DA;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Yesteryear", cursive;
+}
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-cream font-sans text-ink antialiased; }
+  button:disabled { cursor: not-allowed; }
+  input, textarea { font: inherit; }
+  :focus-visible { outline: 3px solid color-mix(in srgb, var(--color-brand) 45%, transparent); outline-offset: 2px; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-line bg-white; }
+  .pick { @apply rounded-2xl border-[1.5px] border-line bg-white text-left transition-colors; }
+  .pick[aria-pressed="true"] { @apply border-2 border-brand ring-4 ring-brand/10; }
+  .chip { @apply inline-flex min-h-10 items-center rounded-full border-[1.5px] border-line bg-white px-4 text-[13px] font-bold; }
+  .chip[aria-pressed="true"] { @apply border-brand bg-brand text-white; }
+  .chip:disabled { @apply border-line bg-[#F6F1E8] text-[#8C7B6E]; }
+  .field { @apply h-12 w-full rounded-xl border-[1.5px] border-[#E2D4BD] bg-white px-3.5 text-[15px] font-medium text-ink outline-none focus:border-brand; }
+  .label { @apply flex flex-col gap-1.5 text-[13px] font-semibold; }
+  .radio { @apply size-5 shrink-0 rounded-full border-2 border-[#C9B79C]; }
+  [aria-pressed="true"] .radio, .radio.on { @apply border-[6px] border-brand; }
+  .btn-primary { @apply inline-flex h-13 items-center justify-center rounded-2xl bg-brand px-5 text-[15px] font-extrabold text-white disabled:bg-[#EDE3D3] disabled:text-body; }
+  .pill-btn { @apply flex h-13.5 flex-1 items-center gap-2.5 rounded-full bg-brand px-4 text-base font-extrabold text-white shadow-lg shadow-brand/25 disabled:bg-[#EDE3D3] disabled:text-muted disabled:shadow-none; }
+  .badge-ok { @apply rounded-lg bg-ok-soft px-2.5 py-1 text-xs font-extrabold whitespace-nowrap text-ok; }
+  .badge-warn { @apply rounded-lg bg-warn-soft px-2.5 py-1 text-xs font-extrabold whitespace-nowrap text-warn; }
+  .h-sec { @apply m-0 text-lg font-extrabold; }
+}

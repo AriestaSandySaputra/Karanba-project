@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Font self-host (hanya subset latin & bobot yang dipakai) ===== */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/dm-sans-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('./fonts/dm-sans-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('./fonts/dm-sans-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/dm-sans-latin-700-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./fonts/playfair-display-latin-700-normal.woff2') format('woff2');
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 6rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-karanba-cream font-sans text-karanba-ink antialiased;
+  }
+}
+
+@layer components {
+  .display-font {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+  .hero-art {
+    background:
+      radial-gradient(circle at 74% 25%, rgba(255, 255, 255, .42) 0 8%, transparent 8.3%),
+      radial-gradient(ellipse at 50% 100%, rgba(123, 36, 56, .09), transparent 55%),
+      linear-gradient(145deg, #eadcc2, #dfcfaf);
+  }
+  .food-placeholder {
+    background: linear-gradient(135deg, rgba(255, 255, 255, .38), rgba(255, 255, 255, .05));
+    border: 1px solid rgba(123, 36, 56, .12);
+  }
+  /* Sisi kiri-kanan marquee memudar */
+  .marquee-fade {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  }
+  /* Dipasang lewat JS saat marquee di luar layar (hemat baterai) */
+  .marquee-paused {
+    animation-play-state: paused;
+  }
+}

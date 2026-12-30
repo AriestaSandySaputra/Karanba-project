@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Masuk · Karanba Admin</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="/static/login.js" defer></script>
+</head>
+<body class="flex min-h-dvh items-center justify-center bg-gradient-to-br from-karanba-wine to-karanba-wineDark px-4">
+  <main class="w-full max-w-sm rounded-3xl bg-white p-7 shadow-soft">
+    <p class="display-font text-3xl font-bold text-karanba-wine">Karanba</p>
+    <p class="mt-1 text-sm text-stone-600">Masuk ke dashboard admin</p>
+    <p id="err" class="mt-4 hidden rounded-xl border border-red-200 bg-red-50 px-3 py-2 text-sm font-semibold text-red-800" role="alert"></p>
+    <div class="mt-5 space-y-4">
+      <label class="block"><span class="mb-1 block text-sm font-bold">Email</span>
+        <input id="email" type="email" autocomplete="username" class="w-full rounded-xl border border-karanba-sand px-3.5 py-2.5 text-sm outline-none transition focus:border-karanba-wine focus:ring-2 focus:ring-karanba-wine/20" /></label>
+      <label class="block"><span class="mb-1 block text-sm font-bold">Kata sandi</span>
+        <input id="password" type="password" autocomplete="current-password" class="w-full rounded-xl border border-karanba-sand px-3.5 py-2.5 text-sm outline-none transition focus:border-karanba-wine focus:ring-2 focus:ring-karanba-wine/20" /></label>
+      <button id="go" type="button" class="w-full rounded-full bg-karanba-wine px-5 py-2.5 text-sm font-bold text-white transition hover:bg-karanba-wineDark disabled:opacity-60">Masuk</button>
+    </div>
+  </main>
+</body>
+</html>

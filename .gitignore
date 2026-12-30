@@ -1,0 +1,25 @@
+# rahasia (password, token) - jangan pernah di-upload
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# bisa dibuat ulang (npm install / go build)
+node_modules/
+bin/
+
+# foto unggahan dari dashboard admin
+uploads/
+
+# file besar / arsip / sementara
+*.iso
+*.exe
+*.zip
+~$*
+.vscode/
+Thumbs.db
+desktop.ini
+
+# sisa "Simpan halaman" dari browser (nama file terlalu panjang untuk Windows)
+*_files/

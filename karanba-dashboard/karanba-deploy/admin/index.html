@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#7B2438" />
+  <title>Karanba Admin</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <script src="../assets/data.js" defer></script>
+  <script src="./admin.js" defer></script>
+</head>
+<body class="group bg-[#faf6ee] text-karanba-ink">
+  <svg width="0" height="0" class="absolute" aria-hidden="true" focusable="false"><defs><symbol id="a-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol><symbol id="a-box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol><symbol id="a-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></symbol><symbol id="a-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol><symbol id="a-rocket" viewBox="0 0 24 24"><path d="M16 16l-4-4-4 4M12 12v9"/><path d="M20.4 18.4A5 5 0 0 0 18 9h-1.3A8 8 0 1 0 4 16.3"/></symbol><symbol id="a-settings" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol><symbol id="a-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="a-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></symbol><symbol id="a-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="a-eyeoff" viewBox="0 0 24 24"><path d="M17.9 17.9A10.9 10.9 0 0 1 12 20C5 20 1 12 1 12a18.5 18.5 0 0 1 5.1-5.9M9.9 4.2A9.1 9.1 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.2 3.2M14.1 14.1a3 3 0 1 1-4.2-4.2M1 1l22 22"/></symbol><symbol id="a-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6"/></symbol><symbol id="a-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol><symbol id="a-up" viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></symbol><symbol id="a-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol><symbol id="a-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol><symbol id="a-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol><symbol id="a-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol><symbol id="a-alert" viewBox="0 0 24 24"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></symbol><symbol id="a-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol><symbol id="a-menu" viewBox="0 0 24 24"><path d="M3 12h18M3 6h18M3 18h18"/></symbol><symbol id="a-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M4.9 4.9l14.2 14.2"/></symbol><symbol id="a-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></symbol><symbol id="a-swap" viewBox="0 0 24 24"><path d="M17 1l4 4-4 4M3 11V9a4 4 0 0 1 4-4h14M7 23l-4-4 4-4M21 13v2a4 4 0 0 1-4 4H3"/></symbol><symbol id="a-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></symbol><symbol id="a-camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol><symbol id="a-chevl" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6M21 18l-6-6 6-6" transform="translate(-3 0)"/></symbol></defs></svg>
+
+  <div id="scrim" class="fixed inset-0 z-30 hidden bg-karanba-ink/50 lg:hidden"></div>
+
+  <aside id="sidebar" class="fixed inset-y-0 left-0 z-40 flex w-64 -translate-x-full lg:group-data-[collapsed]:w-[4.5rem] flex-col overflow-hidden bg-gradient-to-b from-karanba-wine to-karanba-wineDark text-white transition-[transform,width] duration-300 lg:translate-x-0">
+    <div class="pointer-events-none absolute -bottom-28 -left-28 h-72 w-72 rounded-full border-[32px] border-white/5"></div>
+    <div class="pointer-events-none absolute -right-16 top-1/3 h-40 w-40 rounded-full border-[20px] border-white/5"></div>
+    <div class="relative flex items-center gap-3 px-6 py-6 lg:group-data-[collapsed]:justify-center lg:group-data-[collapsed]:px-0">
+      <span class="display-font text-3xl font-bold tracking-tight lg:group-data-[collapsed]:hidden">Karanba</span>
+      <span class="hidden display-font text-3xl font-bold lg:group-data-[collapsed]:block" aria-hidden="true">K</span>
+      <span class="rounded-full bg-karanba-cream px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-karanba-wine lg:group-data-[collapsed]:hidden">Admin</span>
+      <button type="button" data-action="collapse" aria-label="Ciutkan sidebar" title="Ciutkan / lebarkan sidebar" class="ml-auto hidden h-8 w-8 items-center justify-center rounded-lg text-white/70 transition hover:bg-white/10 hover:text-white lg:flex lg:group-data-[collapsed]:hidden"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-chevl"></use></svg></button>
+    </div>
+    <div class="relative px-3 pb-3">
+      <div class="relative lg:group-data-[collapsed]:hidden">
+        <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-white/60"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-search"></use></svg></span>
+        <input id="nav-search" type="search" autocomplete="off" placeholder="Cari menu, pelanggan, halaman..." aria-label="Cari di dashboard" class="[&::-webkit-search-cancel-button]:hidden w-full rounded-xl border border-white/15 bg-white/10 py-2.5 pl-9 pr-3 text-sm text-white outline-none transition placeholder:text-white/50 focus:border-karanba-sand focus:bg-white/15" />
+      </div>
+      <button type="button" data-action="expand-search" aria-label="Cari" title="Cari" class="mx-auto hidden h-10 w-10 items-center justify-center rounded-xl text-white/75 transition hover:bg-white/10 hover:text-white lg:group-data-[collapsed]:flex"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-search"></use></svg></button>
+      <button type="button" data-action="collapse" aria-label="Lebarkan sidebar" title="Lebarkan sidebar" class="mx-auto mt-1 hidden h-10 w-10 items-center justify-center rounded-xl text-white/75 transition hover:bg-white/10 hover:text-white lg:group-data-[collapsed]:flex"><svg class="h-5 w-5 rotate-180" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-chevl"></use></svg></button>
+    </div>
+    <nav id="nav-list" class="relative flex-1 space-y-1 overflow-y-auto px-3" aria-label="Menu admin">
+        <a href="#/dashboard" data-nav="dashboard" title="Ringkasan" class="group flex items-center gap-3 rounded-xl px-3.5 py-2.5 lg:group-data-[collapsed]:justify-center lg:group-data-[collapsed]:px-0 text-sm font-semibold text-white/75 transition hover:bg-white/10 hover:text-white aria-[current=page]:bg-karanba-cream aria-[current=page]:text-karanba-wine"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-home"></use></svg><span class="lg:group-data-[collapsed]:hidden">Ringkasan</span></a>
+        <a href="#/menu" data-nav="menu" title="Menu" class="group flex items-center gap-3 rounded-xl px-3.5 py-2.5 lg:group-data-[collapsed]:justify-center lg:group-data-[collapsed]:px-0 text-sm font-semibold text-white/75 transition hover:bg-white/10 hover:text-white aria-[current=page]:bg-karanba-cream aria-[current=page]:text-karanba-wine"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-box"></use></svg><span class="lg:group-data-[collapsed]:hidden">Menu</span></a>
+        <a href="#/foto" data-nav="foto" title="Galeri Foto" class="group flex items-center gap-3 rounded-xl px-3.5 py-2.5 lg:group-data-[collapsed]:justify-center lg:group-data-[collapsed]:px-0 text-sm font-semibold text-white/75 transition hover:bg-white/10 hover:text-white aria-[current=page]:bg-karanba-cream aria-[current=page]:text-karanba-wine"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-image"></use></svg><span class="lg:group-data-[collapsed]:hidden">Galeri Foto</span></a>
+        <a href="#/pelanggan" data-nav="pelanggan" title="Pelanggan" class="group flex items-center gap-3 rounded-xl px-3.5 py-2.5 lg:group-data-[collapsed]:justify-center lg:group-data-[collapsed]:px-0 text-sm font-semibold text-white/75 transition hover:bg-white/10 hover:text-white aria-[current=page]:bg-karanba-cream aria-[current=page]:text-karanba-wine"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-users"></use></svg><span class="lg:group-data-[collapsed]:hidden">Pelanggan</span></a>
+        <a href="#/publikasi" data-nav="publikasi" title="Publikasi" class="group flex items-center gap-3 rounded-xl px-3.5 py-2.5 lg:group-data-[collapsed]:justify-center lg:group-data-[collapsed]:px-0 text-sm font-semibold text-white/75 transition hover:bg-white/10 hover:text-white aria-[current=page]:bg-karanba-cream aria-[current=page]:text-karanba-wine"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-rocket"></use></svg><span class="lg:group-data-[collapsed]:hidden">Publikasi</span><span id="nav-pub-dot" class="ml-auto hidden h-2.5 w-2.5 rounded-full bg-amber-400"></span></a>
+        <a href="#/pengaturan" data-nav="pengaturan" title="Pengaturan" class="group flex items-center gap-3 rounded-xl px-3.5 py-2.5 lg:group-data-[collapsed]:justify-center lg:group-data-[collapsed]:px-0 text-sm font-semibold text-white/75 transition hover:bg-white/10 hover:text-white aria-[current=page]:bg-karanba-cream aria-[current=page]:text-karanba-wine"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-settings"></use></svg><span class="lg:group-data-[collapsed]:hidden">Pengaturan</span></a>
+    </nav>
+    <div id="search-results" class="relative hidden flex-1 overflow-y-auto px-3 pb-3" role="listbox" aria-label="Hasil pencarian"></div>
+    <div class="relative m-4 rounded-2xl bg-white/10 lg:group-data-[collapsed]:hidden p-4 text-xs leading-5 text-white/80">
+      <p class="flex items-center gap-1.5 font-bold text-white"><svg class="h-3.5 w-3.5 text-karanba-sand" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-sparkle"></use></svg> Mode lokal</p>
+      <p class="mt-1">Perubahan tersimpan di browser ini. Klik <b>Publikasi</b> untuk membuat paket pembaruan website.</p>
+    </div>
+  </aside>
+
+  <div class="transition-[padding] duration-300 lg:pl-64 lg:group-data-[collapsed]:pl-[4.5rem]">
+    <header class="sticky top-0 z-20 flex items-center gap-3 border-b border-karanba-sand/60 bg-white/85 px-4 py-3 backdrop-blur sm:px-6">
+      <button type="button" data-action="sidebar" aria-label="Buka menu" class="rounded-lg p-2 text-karanba-wine transition hover:bg-karanba-cream lg:hidden"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-menu"></use></svg></button>
+      <h1 id="page-title" class="display-font text-xl font-bold text-karanba-wine sm:text-2xl">Ringkasan</h1>
+      <div class="ml-auto flex items-center gap-2">
+        <a href="../index.html" target="_blank" rel="noopener noreferrer" class="hidden items-center gap-1.5 rounded-full border border-karanba-sand px-3.5 py-2 text-sm font-semibold text-karanba-wine transition hover:bg-karanba-cream sm:inline-flex"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-external"></use></svg> Lihat website</a>
+        <a id="pub-badge" href="#/publikasi" class="hidden items-center gap-1.5 rounded-full bg-amber-100 px-3.5 py-2 text-sm font-bold text-amber-900 transition hover:bg-amber-200"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#a-rocket"></use></svg><span id="pub-badge-text"></span></a>
+        <span class="flex h-9 w-9 items-center justify-center rounded-full bg-karanba-wine text-sm font-bold text-white" aria-hidden="true">K</span>
+      </div>
+    </header>
+
+    <main id="view" class="mx-auto max-w-6xl transition-[max-width] duration-300 lg:group-data-[collapsed]:max-w-[96rem] px-4 py-6 sm:px-6 sm:py-8" tabindex="-1"></main>
+    <p class="px-6 pb-8 text-center text-xs text-stone-500">Karanba Admin &middot; data tersimpan lokal di browser ini</p>
+  </div>
+
+  <!-- Laci edit menu -->
+  <dialog id="drawer" class="m-0 my-0 ml-auto mr-0 h-dvh max-h-none w-full max-w-3xl overflow-hidden bg-[#faf6ee] p-0 text-karanba-ink shadow-2xl backdrop:bg-karanba-ink/50"></dialog>
+  <!-- Modal umum -->
+  <dialog id="modal" class="m-auto w-[calc(100%-2rem)] max-w-md rounded-3xl bg-white p-0 text-karanba-ink shadow-2xl backdrop:bg-karanba-ink/50"></dialog>
+  <!-- Konfirmasi -->
+  <dialog id="confirm" class="m-auto w-[calc(100%-2rem)] max-w-sm rounded-3xl bg-white p-6 text-karanba-ink shadow-2xl backdrop:bg-karanba-ink/50">
+    <h2 id="confirm-title" class="text-lg font-bold text-karanba-wine"></h2>
+    <p id="confirm-text" class="mt-2 text-sm leading-6 text-stone-600"></p>
+    <div class="mt-5 flex justify-end gap-2">
+      <button type="button" data-action="confirm-no" class="rounded-full px-4 py-2 text-sm font-semibold text-stone-600 transition hover:bg-karanba-cream">Batal</button>
+      <button id="confirm-ok" type="button" data-action="confirm-yes" class="rounded-full bg-karanba-wine px-5 py-2 text-sm font-bold text-white transition hover:bg-karanba-wineDark"></button>
+    </div>
+  </dialog>
+
+  <input id="file-photo" type="file" accept="image/*" class="hidden" />
+  <input id="file-multi" type="file" accept="image/*" multiple class="hidden" />
+  <input id="file-restore" type="file" accept="application/json,.json" class="hidden" />
+  <div id="toasts" class="pointer-events-none fixed inset-x-0 bottom-4 z-50 flex flex-col items-center gap-2 px-4" aria-live="polite"></div>
+</body>
+</html>

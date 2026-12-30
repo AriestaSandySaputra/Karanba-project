@@ -1,0 +1,4 @@
+# Static site: no build step on Netlify. CSS is pre-built into assets/styles.css.
+# Security and cache headers are in the _headers file.
+[build]
+  publish = "."

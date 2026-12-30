@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Karanba — snack box, lunch box, nasi kuning box, snack satuan, dan hampers untuk setiap momen." />
+  <title>Karanba — Spread Love Through Taste</title>
+
+  <!-- Tailwind CSS CDN: cocok untuk prototipe. Untuk production, gunakan Tailwind CLI/Vite. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            karanba: {
+              wine: '#7B2438',
+              wineDark: '#641B2D',
+              cream: '#F4EBDD',
+              sand: '#E7D8BC',
+              taupe: '#B9A783',
+              ink: '#282323'
+            }
+          },
+          fontFamily: {
+            display: ['Georgia', 'Times New Roman', 'serif'],
+            sans: ['Inter', 'Arial', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(74, 48, 35, .10)'
+          },
+        keyframes: {
+        marquee: {
+          '0%':   { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' }
+        }
+      },
+        animation: {
+        marquee: 'marquee 45s linear infinite'
+      }  
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+    body { font-family: 'DM Sans', Arial, sans-serif; }
+    .display-font { font-family: 'Playfair Display', Georgia, serif; }
+    .hero-art {
+      background:
+        radial-gradient(circle at 74% 25%, rgba(255,255,255,.42) 0 8%, transparent 8.3%),
+        radial-gradient(ellipse at 50% 100%, rgba(123,36,56,.09), transparent 55%),
+        linear-gradient(145deg, #eadcc2, #dfcfaf);
+    }
+    .food-placeholder {
+      background: linear-gradient(135deg, rgba(255,255,255,.38), rgba(255,255,255,.05));
+      border: 1px solid rgba(123,36,56,.12);
+    }
+  </style>
+</head>
+
+<body class="bg-karanba-cream text-karanba-ink antialiased">
+
+  <!-- NAVBAR ATAS (logo) -->
+<header class="relative z-40 border-b border-black/5 bg-karanba-cream/95">
+  <div class="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-4 sm:px-8 lg:px-12">
+    <a href="#beranda" class="flex shrink-0 items-center" aria-label="Karanba, beranda">
+      <img src="./Foto/logo/Karanba.png" alt="Karanba — Spread love through taste"
+           width="200" height="64" decoding="async" fetchpriority="high"
+           class="h-12 w-auto sm:h-14" />
+    </a>
+  </div>
+</header>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<div id="wa-widget" class="fixed bottom-5 right-5 z-[60] flex flex-col items-end gap-3 sm:bottom-6 sm:right-6">
+
+  <!-- Bubble sapaan (muncul otomatis, bisa ditutup) -->
+  <div id="wa-bubble" role="status"
+       class="pointer-events-none relative max-w-[250px] translate-y-2 rounded-2xl rounded-br-sm bg-white p-4 pr-9 opacity-0 shadow-soft ring-1 ring-black/5 transition duration-500">
+    <button id="wa-close" type="button" aria-label="Tutup sapaan"
+            class="absolute right-2 top-2 flex h-6 w-6 items-center justify-center rounded-full text-sm text-stone-400 transition-colors hover:bg-stone-100 hover:text-stone-700">&times;</button>
+    <p class="text-sm font-bold text-karanba-wine">Halo, Kak! 👋</p>
+    <p class="mt-1 text-xs leading-5 text-stone-600">Mau pesan snack box, lunch box, atau hampers? Chat kami, langsung dibantu admin.</p>
+    <p class="mt-2 flex items-center gap-1.5 text-[11px] font-semibold text-emerald-600">
+      <span class="h-2 w-2 rounded-full bg-emerald-500"></span>Online · 07.00 - 21.00 WIB
+    </p>
+  </div>
+
+  <!-- Tombol -->
+  <a href="https://api.whatsapp.com/send?phone=6289613042484&text=Halo%20Karanba%2C%20saya%20mau%20order.%20Mohon%20info%20menu%20dan%20harganya."
+     target="_blank" rel="noopener" aria-label="Hubungi Karanba lewat WhatsApp"
+     class="group relative flex h-14 items-center rounded-full bg-[#25D366] text-white shadow-lg shadow-emerald-700/30 transition duration-300 hover:-translate-y-1 hover:bg-[#1ebe5b] hover:shadow-xl sm:h-16">
+
+    <!-- Label: melebar saat hover (desktop) -->
+    <span class="max-w-0 overflow-hidden whitespace-nowrap pl-0 text-sm font-bold opacity-0 transition-all duration-300 group-hover:max-w-[170px] group-hover:pl-6 group-hover:opacity-100 group-focus-visible:max-w-[170px] group-focus-visible:pl-6 group-focus-visible:opacity-100">
+      Hubungi Kami
+    </span>
+
+    <!-- Ikon + cincin berdenyut -->
+    <span class="relative flex h-14 w-14 shrink-0 items-center justify-center sm:h-16 sm:w-16">
+      <span class="absolute inset-0 animate-ping rounded-full bg-[#25D366] opacity-40 motion-reduce:animate-none" aria-hidden="true"></span>
+      <i class="fa-brands fa-whatsapp relative text-[2rem] sm:text-4xl"></i>
+    </span>
+  </a>
+</div>
+
+
+  <main>
+    <!-- HERO -->
+    <section id="beranda" class="overflow-hidden">
+      <div class="mx-auto grid max-w-[1440px] items-center gap-8 px-5 py-8 sm:px-8 sm:py-10 lg:min-h-[480px] lg:grid-cols-[.94fr_1.06fr] lg:gap-12 lg:px-12 lg:py-10">
+        <div class="order-2 max-w-[620px] lg:order-1">
+          <p class="mb-4 text-xs font-bold uppercase tracking-[.18em] text-karanba-wine sm:text-sm">Spread love through the taste</p>
+          <h1 class="display-font max-w-[650px] text-[2.75rem] font-bold leading-[1.04] tracking-[-.045em] text-karanba-wine sm:text-5xl md:text-6xl xl:text-[4.25rem]">
+            Hidangan<br class="hidden sm:block" /> Lezat untuk<br class="hidden sm:block" /> Setiap Momen.
+          </h1>
+          <p class="mt-4 max-w-[590px] text-base leading-7 text-stone-600 sm:text-lg sm:leading-8">
+            Snack box, lunch box, nasi kuning box, snack satuan, dan hampers untuk kebutuhan harian maupun acara spesial.
+          </p>
+          <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-medium text-stone-500">
+            <span class="inline-flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-karanba-wine"></span>Freshly prepared</span>
+            <span class="inline-flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-karanba-wine"></span>Untuk berbagai acara</span>
+          </div>
+        </div>
+
+        <div class="hero-art relative order-1 flex min-h-[240px] items-center justify-center overflow-hidden rounded-[2rem] p-4 sm:min-h-[320px] sm:p-6 lg:order-2 lg:min-h-[420px]">
+          <div class="absolute -right-12 -top-14 h-52 w-52 rounded-full border border-white/30"></div>
+          <div class="absolute -bottom-24 -left-16 h-64 w-64 rounded-full border border-white/30"></div>
+
+          <div class="relative w-full max-w-[440px] text-center">
+            <div class="food-placeholder relative aspect-[4/3] w-full overflow-hidden rounded-[1.5rem] shadow-soft">
+              <!-- Gambar hero dimuat lebih dulu (fetchpriority), jangan lazy -->
+              <img src="./Foto/snackbox1.JPG" alt="Produk Snack Box Karanba" width="880" height="660" fetchpriority="high" decoding="async" class="absolute inset-0 h-full w-full object-cover" />
+            </div>
+            <p class="display-font mt-3 text-xl font-bold text-karanba-wine sm:text-2xl">A little box of happiness</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU STICKY (posisi tetap di bawah hero, ikut saat scroll) -->
+    <header id="site-header" class="sticky top-0 z-50 border-b border-black/5 bg-[#faf6ee]/95 backdrop-blur">
+      <div class="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-4 sm:px-8 lg:justify-center lg:px-12 lg:pb-4 lg:pt-8">
+
+        <!-- Nama/logo, hanya tampil di mobile agar tombol hamburger seimbang -->
+        <a href="#beranda" class="text-base font-bold lg:hidden">Karanba</a>
+
+        <!-- Menu desktop -->
+        <nav class="hidden items-center gap-7 lg:flex" aria-label="Navigasi utama">
+          <a href="#snack-box" data-cat="snack-box" class="group relative py-2 font-semibold transition-colors duration-300 hover:text-karanba-wine">Snack Box<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 rounded bg-karanba-wine transition-transform duration-300 group-hover:scale-x-100"></span></a>
+          <a href="#lunch-box" data-cat="lunch-box" class="group relative py-2 font-semibold transition-colors duration-300 hover:text-karanba-wine">Lunch Box<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 rounded bg-karanba-wine transition-transform duration-300 group-hover:scale-x-100"></span></a>
+          <a href="#hampers" data-cat="hampers" class="group relative py-2 font-semibold transition-colors duration-300 hover:text-karanba-wine">Hampers<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 rounded bg-karanba-wine transition-transform duration-300 group-hover:scale-x-100"></span></a>
+          <a href="#cara-pesan" class="group relative py-2 font-semibold transition-colors duration-300 hover:text-karanba-wine">Cara Pesan<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 rounded bg-karanba-wine transition-transform duration-300 group-hover:scale-x-100"></span></a>
+          <a href="#kontak" class="group relative py-2 font-semibold transition-colors duration-300 hover:text-karanba-wine">Kontak<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 rounded bg-karanba-wine transition-transform duration-300 group-hover:scale-x-100"></span></a>
+        </nav>
+
+        <!-- Tombol hamburger -->
+        <button id="menu-toggle" type="button"
+          class="inline-flex h-10 w-10 items-center justify-center rounded-lg transition-colors hover:bg-karanba-sand lg:hidden"
+          aria-controls="mobile-menu" aria-expanded="false" aria-label="Buka menu">
+          <svg id="icon-open" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="hidden h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Menu mobile -->
+      <nav id="mobile-menu" class="hidden border-t border-black/10 lg:hidden" aria-label="Navigasi mobile">
+        <div class="flex flex-col px-5 py-2 sm:px-8">
+          <a class="py-3 text-sm font-semibold transition-colors hover:text-karanba-wine" href="#snack-box" data-cat="snack-box">Snack Box</a>
+          <a class="py-3 text-sm font-semibold transition-colors hover:text-karanba-wine" href="#lunch-box" data-cat="lunch-box">Lunch Box</a>
+          <a class="py-3 text-sm font-semibold transition-colors hover:text-karanba-wine" href="#hampers" data-cat="hampers">Hampers</a>
+          <a class="py-3 text-sm font-semibold transition-colors hover:text-karanba-wine" href="#cara-pesan">Cara Pesan</a>
+          <a class="py-3 text-sm font-semibold transition-colors hover:text-karanba-wine" href="#kontak">Kontak</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- MENU HIGHLIGHTS (kartu tetap sama seperti semula) -->
+    <section id="menu" class="bg-white/55 pb-16 pt-1 sm:pb-20 sm:pt-1">
+      <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-8">
+        <!-- Panel isi menu: 6 kotak ke bawah, muncul saat Snack Box / Lunch Box / Hampers diklik -->
+        <div id="menu-detail" class="mt-2 hidden scroll-mt-24" aria-live="polite">
+          <div class="mb-6 flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <h3 id="detail-title" class="display-font text-3xl font-bold text-karanba-wine"></h3>
+              <p id="detail-desc" class="mt-1 text-sm text-stone-600"></p>
+            </div>
+          </div>
+          <ul id="detail-grid" class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARA PESAN -->
+    <section id="cara-pesan" class="py-16 sm:py-20">
+      <div class="mx-auto grid max-w-[1440px] gap-10 px-5 sm:px-8 lg:grid-cols-2 lg:items-center lg:px-12">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[.18em] text-karanba-wine">Mudah dan praktis</p>
+          <h2 class="display-font mt-3 text-4xl font-bold leading-tight text-karanba-wine sm:text-5xl">Pesan makanan favoritmu dengan mudah.</h2>
+          <p class="mt-5 max-w-xl leading-7 text-stone-600">Ceritakan kebutuhan acaramu, pilih menu, lalu tim Karanba akan membantu proses pemesanan.</p>
+          <a href="#kontak" class="mt-7 inline-flex rounded-xl bg-karanba-wine px-7 py-4 font-bold text-white transition hover:bg-karanba-wineDark">Hubungi Karanba</a>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-3">
+          <div class="rounded-2xl bg-white p-5 shadow-soft"><span class="display-font text-3xl font-bold text-karanba-wine">01</span><h3 class="mt-4 font-bold">Pilih menu</h3><p class="mt-2 text-sm leading-6 text-stone-600">Tentukan jenis box dan isi sesuai kebutuhan.</p></div>
+          <div class="rounded-2xl bg-white p-5 shadow-soft"><span class="display-font text-3xl font-bold text-karanba-wine">02</span><h3 class="mt-4 font-bold">Konfirmasi pesanan</h3><p class="mt-2 text-sm leading-6 text-stone-600">Diskusikan jumlah, tanggal, dan alamat pengiriman.</p></div>
+          <div class="rounded-2xl bg-white p-5 shadow-soft"><span class="display-font text-3xl font-bold text-karanba-wine">03</span><h3 class="mt-4 font-bold">Pesanan diantar</h3><p class="mt-2 text-sm leading-6 text-stone-600">Nikmati sajian Karanba di momen spesialmu.</p></div>
+        </div>
+      </div>
+    </section>
+  
+  <section class="py-16">
+  <div class="mx-auto max-w-3xl px-5 text-center">
+    <span class="inline-block rounded-full bg-rose-50 px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-karanba-wine">Trusted Partners</span>
+    <h2 class="display-font mt-3 text-4xl font-bold text-karanba-wine">Our Customer</h2>
+    <p class="mt-3 text-stone-600">Beberapa instansi, perusahaan, dan pelanggan setia yang telah mempercayakan kebutuhan konsumsi acaranya kepada Karanba.</p>
+  </div>
+
+  <!-- Jendela marquee: sisi kiri-kanan memudar -->
+ <div class="group mt-10 space-y-6 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+
+  <!-- Baris 1: ke kiri -->
+  <ul data-marquee class="flex w-max animate-marquee items-center group-hover:[animation-play-state:paused] motion-reduce:animate-none">
+    <li class="mx-6 flex w-36 shrink-0 flex-col items-center gap-2 sm:mx-8 sm:w-40">
+      <img src="C:\Web develop karanba\Foto\logo\fastrata_logo.png" alt="Fastrata Buana" width="160" height="64" loading="lazy" decoding="async"
+           class="h-14 w-auto max-w-full object-contain" />
+      <span class="text-center text-xs font-semibold text-stone-600">Fastrata Buana</span>
+    </li>
+    <li class="mx-6 flex w-36 shrink-0 flex-col items-center gap-2 sm:mx-8 sm:w-40">
+      <img src="C:\Web develop karanba\Foto\logo\kapal_api.png" alt="Kapal Api Group" width="160" height="64" loading="lazy" decoding="async"
+           class="h-14 w-auto max-w-full object-contain" />
+      <span class="text-center text-xs font-semibold text-stone-600">Kapal Api Group</span>
+    </li>
+     <li class="mx-6 flex w-36 shrink-0 flex-col items-center gap-2 sm:mx-8 sm:w-40">
+      <img src="C:\Web develop karanba\Foto\logo\EHI.png" alt="Exeins Health Initiatives" width="160" height="64" loading="lazy" decoding="async"
+           class="h-14 w-auto max-w-full object-contain" />
+      <span class="text-center text-xs font-semibold text-stone-600">Exeins Health Initiatives</span>
+    </li>
+    <!-- ...logo baris 1 lainnya -->
+  </ul>
+
+  <!-- Baris 2: ke kanan (arah berlawanan) -->
+  <ul data-marquee class="flex w-max animate-marquee items-center [animation-direction:reverse] [animation-duration:55s] group-hover:[animation-play-state:paused] motion-reduce:animate-none">
+    <li class="mx-6 flex w-36 shrink-0 flex-col items-center gap-2 sm:mx-8 sm:w-40">
+      <img src="C:\Web develop karanba\Foto\logo\pupr.png" alt="Kementerian PUPR" width="160" height="64" loading="lazy" decoding="async"
+           class="h-14 w-auto max-w-full object-contain" />
+      <span class="text-center text-xs font-semibold text-stone-600">Kementerian PUPR</span>
+    </li>
+    <li class="mx-6 flex w-36 shrink-0 flex-col items-center gap-2 sm:mx-8 sm:w-40">
+      <img src="C:\Web develop karanba\Foto\logo\sequis.svg" alt="Sequis Life" width="160" height="64" loading="lazy" decoding="async"
+           class="h-14 w-auto max-w-full object-contain" />
+      <span class="text-center text-xs font-semibold text-stone-600">Sequis Life </span>
+    </li>
+     <li class="mx-6 flex w-36 shrink-0 flex-col items-center gap-2 sm:mx-8 sm:w-40">
+      <img src="C:\Web develop karanba\Foto\logo\morula.svg" alt="Morula IVF Jakarta" width="160" height="64" loading="lazy" decoding="async"
+           class="h-14 w-auto max-w-full object-contain" />
+      <span class="text-center text-xs font-semibold text-stone-600">Morula IVF Jakarta </span>
+    </li>
+    <li class="mx-6 flex w-36 shrink-0 flex-col items-center gap-2 sm:mx-8 sm:w-40">
+      <img src="C:\Web develop karanba\Foto\logo\wkc.png" alt="Wijaya Kusuma Contractor" width="160" height="64" loading="lazy" decoding="async"
+           class="h-14 w-auto max-w-full object-contain" />
+      <span class="text-center text-xs font-semibold text-stone-600">Wijaya Kusuma Contractor </span>
+    </li>
+     <li class="mx-6 flex w-36 shrink-0 flex-col items-center gap-2 sm:mx-8 sm:w-40">
+      <img src="C:\Web develop karanba\Foto\logo\kemendag.svg" alt="Kementerian Perdagangan RI" width="160" height="64" loading="lazy" decoding="async"
+           class="h-14 w-auto max-w-full object-contain" />
+      <span class="text-center text-xs font-semibold text-stone-600">Kementerian Perdagangan RI </span>
+    </li>
+    <!-- ...logo baris 2 lainnya -->
+  </ul>
+
+</div>
+</section>
+  </main>
+  <!-- FOOTER / CONTACT -->
+<footer id="kontak" class="bg-karanba-wine text-white">
+  <!-- Pembungkus tunggal: grid dan copyright berbagi lebar & jarak kiri-kanan yang sama -->
+  <div class="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+
+    <!-- Grid 3 kolom -->
+    <div class="grid gap-10 py-12 md:grid-cols-2 md:items-start lg:grid-cols-[1.4fr_1fr_auto]">
+
+      <!-- Kolom 1: brand -->
+    <div>
+    <a href="#beranda" class="inline-block" aria-label="Karanba, beranda">
+    <img src="./Foto/logo/Karanba.png" alt="Karanba — Spread love through taste"
+     width="200" height="64" loading="lazy" decoding="async"
+     class="h-20 w-auto brightness-0 invert sm:h-24" />
+    </a>
+    <p class="mt-4 max-w-lg text-sm leading-6 text-white/80">Penyedia Snack Box, Lunch Box, dan Hampers rumahan berkualitas premium, 100% halal, higienis, dan lezat.</p>
+    </div>
+
+      <!-- Kolom 2: Customer Center -->
+      <div>
+        <h4 class="display-font text-sm font-bold uppercase tracking-wider text-white">Customer Center</h4>
+        <ul class="mt-4 space-y-3 text-xs text-white/85">
+          <li class="flex items-start gap-3">
+            <i class="fa-solid fa-location-dot mt-0.5 w-4 text-center text-white/90"></i>
+            <span>Ciracas, Jakarta Timur, DKI Jakarta</span>
+          </li>
+          <li class="flex items-center gap-3">
+            <i class="fa-brands fa-whatsapp w-4 text-center text-emerald-300"></i>
+            <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20%28silahkan%20isi%20orderannya%29%20bisa?"
+               target="_blank" rel="noopener"
+               class="font-medium transition-colors duration-300 hover:text-white hover:underline">0896-1304-2484 (Tanya Admin)</a>
+          </li>
+          <li class="flex items-center gap-3">
+            <i class="fa-solid fa-clock w-4 text-center text-amber-300"></i>
+            <span>Buka Setiap Hari: 07.00 - 21.00 WIB</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3: Ikuti Kami -->
+      <div class="md:col-span-2 lg:col-span-1">
+        <h4 class="display-font text-sm font-bold uppercase tracking-wider text-white">Ikuti Kami</h4>
+        <div class="mt-4 flex items-center gap-3">
+          <a href="https://www.instagram.com/karanba.co/" target="_blank" rel="noopener" aria-label="Instagram Karanba"
+             class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition duration-300 hover:-translate-y-0.5 hover:bg-white hover:text-karanba-wine">
+            <i class="fa-brands fa-instagram text-lg"></i>
+          </a>
+          <a href="https://api.whatsapp.com/send?phone=6289613042484&text=hallo%20karanba%20saya%20mau%20order%20%28silahkan%20isi%20orderannya%29%20bisa?" target="_blank" rel="noopener" aria-label="WhatsApp Karanba"
+             class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition duration-300 hover:-translate-y-0.5 hover:bg-white hover:text-karanba-wine">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+          </a>
+          <a href="https://maps.app.goo.gl/cdnswkC454QoiRYw7" target="_blank" rel="noopener" aria-label="Lokasi Karanba di Google Maps"
+             class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition duration-300 hover:-translate-y-0.5 hover:bg-white hover:text-karanba-wine">
+            <i class="fa-solid fa-location-dot text-lg"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright (sekarang di dalam pembungkus, sejajar dengan "Karanba") -->
+    <div class="flex flex-col items-center justify-between gap-3 border-t border-white/15 py-5 text-xs text-white/70 sm:flex-row">
+      <p>&copy; <span id="year"></span> Karanba. All rights reserved.</p>
+      <a href="#beranda" class="inline-flex items-center gap-2 transition-colors duration-300 hover:text-white">
+        Kembali ke atas <i class="fa-solid fa-arrow-up text-[10px]"></i>
+      </a>
+    </div>
+
+  </div>
+</footer>
+  
+  <!-- Template satu kotak menu -->
+  <template id="tile-tpl">
+  <li class="group relative cursor-pointer overflow-hidden rounded-2xl bg-white shadow-soft transition duration-300 hover:-translate-y-1 hover:shadow-xl focus-within:ring-2 focus-within:ring-karanba-wine">
+    <div class="relative aspect-[16/9] overflow-hidden bg-karanba-sand">
+      <span data-ph class="absolute inset-0 flex items-center justify-center px-4 text-center font-bold text-karanba-wine/60"></span>
+      <img data-img alt="" width="200" height="100" loading="lazy" decoding="async"
+           class="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+    </div>
+    <div class="p-5">
+      <h4 class="text-lg font-bold">
+        <!-- Link ini melebar menutupi seluruh kartu (after:absolute after:inset-0) -->
+        <a data-wa data-name target="_blank" rel="noopener"
+           class="outline-none after:absolute after:inset-0 after:content-['']"></a>
+      </h4>
+    <ul data-items class="mt-2 list-disc space-y-1 pl-4 text-sm text-stone-600 marker:text-karanba-wine"></ul>
+      <p data-price-wrap class="mt-1 flex flex-wrap items-baseline gap-x-1.5">
+      <span data-price class="text-xl font-extrabold text-karanba-wine"></span>
+      <span data-unit class="text-xs font-semibold text-stone-500"></span>
+      </p>
+      <!-- Catatan: hanya tampil jika item punya "note" -->
+      <p data-note class="mt-2 flex w-full items-start gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2.5 text-xs font-semibold leading-5 text-amber-900">
+        <i class="fa-solid fa-wand-magic-sparkles mt-0.5 text-amber-600" aria-hidden="true"></i>
+        <span data-note-text></span>
+      </p>
+    </div>
+  </li>
+</template>
+
+  <script>
+    /* ========= DATA MENU (edit di sini) =========
+       img : nama file di folder ./Foto/ (jika belum ada, kotak tampil dengan nama menu saja)
+       isi : daftar isi menu
+       CATATAN: isi di bawah hanya CONTOH, ganti dengan menu Karanba yang sebenarnya. */
+    const IMG_DIR = './Foto/';
+    const MENU = {
+      'snack-box': {
+        title: 'Snack Box',
+        desc: 'Cocok untuk meeting, seminar, dan berbagai acara.',
+        items: [
+          { name: 'Snack Box A',       img: 'snackbox1.JPG',    isi: ['Risoles ragout', 'Lemper ayam', 'Brownies kukus', 'Air mineral'],note: 'Bisa di-custom sesuai kebutuhan',harga: 25000, satuan: '/box'},
+          { name: 'Snack Box B',       img: 'snackbox2.jpg', isi: ['Pastel goreng', 'Kue lapis', 'Puding cokelat', 'Air mineral'],note: 'Bisa di-custom sesuai kebutuhan',harga: 30000, satuan: '/box'},
+          { name: 'Snack Box C',       img: 'snackbox3.jpg', isi: ['Sosis solo', 'Dadar gulung', 'Bolu pandan', 'Teh kotak'],note: 'Bisa di-custom sesuai kebutuhan' ,harga: 20000, satuan: '/box'},
+          { name: 'Snack Box Premium', img: 'snackbox4.jpg', isi: ['Croissant isi ayam', 'Cheese roll', 'Muffin cokelat', 'Jus kemasan'],note: 'Bisa di-custom sesuai kebutuhan',harga: 40000, satuan: '/box' },
+          { name: 'Snack Box Manis',   img: 'snackbox5.jpg', isi: ['Brownies', 'Donat mini', 'Cookies', 'Puding'] ,note: 'Bisa di-custom sesuai kebutuhan',harga: 35000, satuan: '/box'},
+          { name: 'Snack Box Gurih',   img: 'snackbox6.jpg', isi: ['Risoles', 'Pastel', 'Lumpia', 'Sosis solo'],note: 'Bisa di-custom sesuai kebutuhan',harga: 45000, satuan: '/box' }
+        ]
+      },
+      'lunch-box': {
+        title: 'Lunch Box',
+        desc: 'Hidangan lengkap dan praktis untuk makan siang bersama.',
+        items: [
+          { name: 'Nasi Ayam Goreng', img: 'Launch_box1.jpg', isi: ['Nasi putih', 'Ayam goreng', 'Tumis sayur', 'Sambal', 'Buah'],note: 'Bisa di-custom sesuai kebutuhan',harga: 50000, satuan: '/box'},
+          { name: 'Nasi Ayam Bakar',  img: 'Launch_box2.jpg', isi: ['Nasi putih', 'Ayam bakar', 'Lalapan', 'Sambal', 'Buah'],note: 'Bisa di-custom sesuai kebutuhan',harga: 55000, satuan: '/box'},
+          { name: 'Nasi Kuning Box',  img: 'Launch_box3.jpg', isi: ['Nasi kuning', 'Ayam suwir', 'Telur balado', 'Perkedel', 'Kering tempe'],note: 'Bisa di-custom sesuai kebutuhan',harga: 60000, satuan: '/box' },
+          { name: 'Nasi Rendang',     img: 'Launch_box4.jpg', isi: ['Nasi putih', 'Rendang sapi', 'Daun singkong', 'Sambal'],note: 'Bisa di-custom sesuai kebutuhan',harga: 65000, satuan: '/box' },
+          { name: 'Nasi Ikan Dori',   img: 'Launch_box5.jpg', isi: ['Nasi putih', 'Dori goreng tepung', 'Sayur', 'Sambal matah'],note: 'Bisa di-custom sesuai kebutuhan',harga: 70000, satuan: '/box' },
+          { name: 'Nasi Katsu',       img: 'Launch_box6.jpg', isi: ['Nasi putih', 'Chicken katsu', 'Salad', 'Saus katsu'] ,note: 'Bisa di-custom sesuai kebutuhan',harga: 60000, satuan: '/box'}
+        ]
+      },
+      'hampers': {
+        title: 'Hampers',
+        desc: 'Bingkisan penuh perhatian untuk orang-orang tersayang.',
+        items: [
+          { name: 'Hampers Mini',        img: 'hampers1.jpg', isi: ['Cookies 1 toples', 'Teh celup', 'Kartu ucapan'] ,note: 'Bisa di-custom sesuai kebutuhan',harga: 70000, satuan: '/box'},
+          { name: 'Hampers Cokelat',     img: 'hampers2.jpg', isi: ['Brownies', 'Cokelat batang', 'Susu kotak', 'Kartu ucapan'],note: 'Bisa di-custom sesuai kebutuhan',harga: 80000, satuan: '/box' },
+          { name: 'Hampers Hari Raya',   img: 'hampers3.jpg', isi: ['Kue kering 3 toples', 'Sirup', 'Kartu ucapan'] ,note: 'Bisa di-custom sesuai kebutuhan',harga: 71000, satuan: '/box'},
+          { name: 'Hampers Ulang Tahun', img: 'hampers4.jpg', isi: ['Cupcake', 'Cookies', 'Balon', 'Kartu ucapan'] ,note: 'Bisa di-custom sesuai kebutuhan',harga: 81000, satuan: '/box'},
+          { name: 'Hampers Corporate',   img: 'hampers5.jpg', isi: ['Snack premium', 'Kopi sachet', 'Tote bag', 'Kartu nama'] ,note: 'Bisa di-custom sesuai kebutuhan',harga: 75000, satuan: '/box'},
+          { name: 'Hampers Teman Kopi',  img: 'hampers6.jpg', isi: ['Kopi', 'Cookies', 'Granola', 'Gula aren'] ,note: 'Bisa di-custom sesuai kebutuhan',harga: 85000, satuan: '/box'}
+        ]
+      }
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const detail = $('menu-detail');
+    const grid = $('detail-grid');
+    const tpl = $('tile-tpl');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const WA_NUMBER = '6289613042484';
+    const SITE_URL  = '';   // isi setelah online, misal 'https://karanba.com' (tanpa garis miring di akhir)
+    const rupiah = (n) => 'Rp ' + new Intl.NumberFormat('id-ID').format(n);
+  
+    
+    function waLink(cat, item) {
+      const lines = [
+      `Halo Karanba, saya tertarik dengan *${item.name}* (${cat.title}).`,
+      '',
+      'Isi menu:',
+      ...item.isi.map((t) => `- ${t}`)
+      ];
+      if (item.note) lines.push('', `Catatan: ${item.note}`);
+      if (item.harga) lines.push('', 'Harga: ' + rupiah(item.harga) + (item.satuan || '/box'));
+      // Link foto: otomatis memakai alamat website saat sudah online
+      const base = location.protocol.startsWith('http') ? location.href : (SITE_URL ? SITE_URL + '/' : '');
+      if (base) lines.push('', 'Foto: ' + new URL(IMG_DIR + item.img, base).href);
+
+      lines.push('', 'Mohon info harga dan ketersediaannya ya.');
+      return 'https://api.whatsapp.com/send?phone=' + WA_NUMBER + '&text=' + encodeURIComponent(lines.join('\n'));
+  }
+
+  
+    function show(key, scroll = true) {
+      const cat = MENU[key];
+      if (!cat) return;
+
+      $('detail-title').textContent = cat.title;
+      $('detail-desc').textContent = cat.desc;
+
+      const frag = document.createDocumentFragment();
+      cat.items.forEach((item) => {
+        const node = tpl.content.cloneNode(true);
+        node.querySelector('[data-ph]').textContent = item.name;
+        node.querySelector('[data-name]').textContent = item.name;
+        const link = node.querySelector('[data-wa]');
+        link.href = waLink(cat, item);
+        link.title = 'Klik untuk pesan via WhatsApp';
+        const priceWrap = node.querySelector('[data-price-wrap]');
+        if (item.harga) {
+        node.querySelector('[data-price]').textContent = rupiah(item.harga);
+        node.querySelector('[data-unit]').textContent = item.satuan || '/box';
+        } else {
+        priceWrap.remove();   // tanpa harga: baris tidak muncul
+        }
+
+
+
+        const img = node.querySelector('[data-img]');
+        img.alt = item.name + ' — Karanba';
+        img.addEventListener('error', () => img.remove()); // foto belum ada → kotak dengan nama menu
+        img.src = IMG_DIR + item.img;
+
+        const noteEl = node.querySelector('[data-note]');
+        if (item.note) noteEl.querySelector('[data-note-text]').textContent = item.note;
+        else noteEl.remove();   // item tanpa catatan: kotak tidak muncul
+
+        const list = node.querySelector('[data-items]');
+        item.isi.forEach((t) => {
+          const li = document.createElement('li');
+          li.textContent = t;
+          list.append(li);
+        });
+        frag.append(node);
+      });
+      grid.replaceChildren(frag);
+
+      detail.classList.remove('hidden');
+      if (scroll) detail.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    }
+
+    function hide() {
+      detail.classList.add('hidden');
+      grid.replaceChildren();
+    }
+
+    // Menu navigasi + link "Lihat pilihan" → tampilkan isi menu
+    document.querySelectorAll('a[data-cat]').forEach((a) =>
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        show(a.dataset.cat);
+        setMenu(false);
+      })
+    );
+    $('detail-close')?.addEventListener('click', hide); // aman walau tombol Tutup tidak ada
+
+    // Saat halaman dibuka: tampilkan Snack Box otomatis (tanpa scroll, supaya hero tetap terlihat).
+    // Jika URL berisi #lunch-box atau #hampers, kategori itu yang dibuka.
+    const hash = location.hash.slice(1);
+    show(MENU[hash] ? hash : 'snack-box', false);
+
+    /* ========= HAMBURGER ========= */
+    const toggle = $('menu-toggle');
+    const menu = $('mobile-menu');
+    const iconOpen = $('icon-open');
+    const iconClose = $('icon-close');
+
+    function setMenu(open) {
+      menu.classList.toggle('hidden', !open);
+      iconOpen.classList.toggle('hidden', open);
+      iconClose.classList.toggle('hidden', !open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+    }
+
+    toggle.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
+    menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+    window.matchMedia('(min-width: 1024px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
+
+    /* ========= MARQUEE SLIDER ========= */
+    document.querySelectorAll('[data-marquee]').forEach((track) => {
+  const wrap = track.parentElement;
+  const originals = [...track.children];
+  if (!originals.length) return;
+
+  const addCopy = (li) => {
+    const c = li.cloneNode(true);
+    c.setAttribute('aria-hidden', 'true');
+    c.querySelector('img')?.setAttribute('alt', '');
+    track.append(c);
+  };
+
+  // 1) Ulang logo sampai satu "set" lebih lebar dari layar
+  let guard = 0;
+  while (track.offsetWidth < wrap.offsetWidth && guard++ < 20) originals.forEach(addCopy);
+
+  // 2) Gandakan set itu sekali lagi supaya putarannya mulus
+  [...track.children].forEach(addCopy);
+  });
+
+  (() => {
+  const bubble = document.getElementById('wa-bubble');
+  const closeBtn = document.getElementById('wa-close');
+  if (!bubble || !closeBtn) return;
+
+  let seen = false;
+  try { seen = sessionStorage.getItem('waBubble') === '1'; } catch (e) {}
+
+  const open = () => bubble.classList.remove('opacity-0', 'translate-y-2', 'pointer-events-none');
+  const shut = () => {
+    bubble.classList.add('opacity-0', 'translate-y-2', 'pointer-events-none');
+    try { sessionStorage.setItem('waBubble', '1'); } catch (e) {}
+  };
+
+  if (!seen) {
+    setTimeout(open, 4000);   // muncul setelah 4 detik
+    setTimeout(shut, 16000);  // hilang sendiri setelah 12 detik tampil
+  }
+  closeBtn.addEventListener('click', shut);
+})();
+  </script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+1. Salin folder "Foto" Anda ke dalam folder ini (sejajar dengan index.html).
+2. Drag FOLDER ini (bukan zip) ke https://app.netlify.com/drop

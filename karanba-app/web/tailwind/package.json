@@ -1,0 +1,17 @@
+{
+  "name": "karanba-web",
+  "private": true,
+  "description": "Tailwind untuk semua halaman di web/. Jalankan npm dari folder web/tailwind/.",
+  "scripts": {
+    "build": "npm run build:admin && npm run build:order",
+    "build:admin": "node node_modules/tailwindcss-v3/lib/cli.js -c ./tailwind.config.js -i ./input.css -o ../static/styles.css --minify",
+    "build:order": "tailwindcss -i ./input_menuorder.css -o ../static/app-menuorder.css --minify",
+    "watch:admin": "node node_modules/tailwindcss-v3/lib/cli.js -c ./tailwind.config.js -i ./input.css -o ../static/styles.css --watch",
+    "watch:order": "tailwindcss -i ./input_menuorder.css -o ../static/app-menuorder.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "tailwindcss-v3": "npm:tailwindcss@^3.4.17"
+  }
+}

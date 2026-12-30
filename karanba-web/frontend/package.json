@@ -1,0 +1,15 @@
+{
+  "name": "karanba-order-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend order Karanba (HTML + Tailwind CSS + vanilla JS)",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./public/assets/app.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./public/assets/app.css --minify",
+    "serve": "npx --yes serve public -l 5173"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
